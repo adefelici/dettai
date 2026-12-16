@@ -46,7 +46,8 @@ Windows geschützt“ anzeigen. Klicke auf **Weitere Informationen** und dann au
   nicht sichtbar.
 - Ordnet Aufnahmen in Ordnern und Unterordnern; Notizen und Bildschirmfotos sind auf der Player-Leiste markiert und
   neben der Transkription aufgelistet.
-- Auf Wunsch nimmt sie auch das Besprechungsvideo auf (wenige Bilder pro Sekunde, MP4 mit Ton), speichert geteilte
+- Auf Wunsch nimmt sie auch das Video der Besprechung oder eines gewählten Fensters auf (wenige Bilder pro Sekunde, MP4
+  mit Ton, in der App zusammen mit dem Transkript anzusehen), merkt sich den Ort der Aufnahmen, speichert geteilte
   Folien von selbst und beschreibt Bildschirmfotos mit KI. Exportiert das Protokoll nach Word, filtert nach Tag und
   Person.
 - Übersetzt, durchsucht das Archiv, beantwortet Fragen zu deinen Aufnahmen und lässt dich das Audio zuschneiden.
@@ -55,6 +56,9 @@ Windows geschützt“ anzeigen. Klicke auf **Weitere Informationen** und dann au
 
 Transkription, Stimmen, KI und Übersetzung laufen auf dem Computer. Im Netz fließen nur der Download der Modelle, beim
 ersten Mal, und die Update-Prüfung: eine anonyme Anfrage an GitHub nach der neuesten Version.
+
+Nur wenn du die Karte einschaltest (optional), gehen Kartenkacheln und die Koordinaten der Aufnahmen (nie ihr
+Inhalt) an OpenStreetMap.
 
 ## Rückmeldungen und Vorschläge
 
