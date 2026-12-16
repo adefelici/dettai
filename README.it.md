@@ -37,6 +37,8 @@ Fai clic su **Ulteriori informazioni**, poi su **Esegui comunque**.
   quando inizia una call su Teams, Zoom, Webex e altri.
 - Trascrive mentre si parla, riconosce le voci e prepara titolo, riassunto, punti chiave e azioni con un modello AI
   che gira sul computer.
+- Mette la registrazione prima di tutto: rifinitura, video, riassunti e le altre attività dopo la call girano una
+  alla volta, a bassa priorità e con un tetto alla CPU, e si fermano all'istante quando parte una nuova call.
 - Durante una registrazione una sovrimpressione mostra le ultime frasi, con i pulsanti per aggiungere una **nota** o
   fare una **schermata** in quel punto preciso. Nessuna delle due si vede quando condividi lo schermo.
 - Organizza le registrazioni in cartelle e sottocartelle; note e schermate sono segnate sulla barra del lettore ed
