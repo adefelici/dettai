@@ -41,6 +41,8 @@ Windows geschützt“ anzeigen. Klicke auf **Weitere Informationen** und dann au
   von selbst starten, wenn ein Anruf in Teams, Zoom, Webex und anderen beginnt.
 - Transkribiert, während gesprochen wird, erkennt Stimmen und erstellt Titel, Zusammenfassung, Kernpunkte und
   Aufgaben mit einem KI-Modell, das auf dem Computer läuft.
+- Die Aufnahme hat Vorrang: Verfeinerung, Video, Zusammenfassungen und die anderen Aufgaben nach dem Anruf laufen
+  nacheinander, mit niedriger Priorität und CPU-Grenze, und halten sofort an, wenn ein neuer Anruf beginnt.
 - Während der Aufnahme zeigt ein verschiebbares Overlay die letzten Sätze, mit Schaltflächen, um an genau dieser
   Stelle eine **Notiz** hinzuzufügen oder ein **Bildschirmfoto** zu machen. Beides ist beim Teilen deines Bildschirms
   nicht sichtbar.
