@@ -43,6 +43,8 @@ The installer is not digitally signed, so on first run Windows may show "Windows
   **screenshot** at that exact point. Neither is visible when you share your screen.
 - Organizes recordings in folders and subfolders; notes and screenshots are marked on the player bar and listed
   beside the transcript.
+- Optionally records a video of the meeting (a few frames per second, MP4 with audio), saves shared slides by
+  itself and describes screenshots with AI. Exports minutes to Word, filters by tag and by person.
 - Translates, searches the archive, answers questions about your recordings and lets you cut the audio.
 
 ## Privacy
