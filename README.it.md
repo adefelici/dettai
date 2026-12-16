@@ -41,6 +41,8 @@ Fai clic su **Ulteriori informazioni**, poi su **Esegui comunque**.
   fare una **schermata** in quel punto preciso. Nessuna delle due si vede quando condividi lo schermo.
 - Organizza le registrazioni in cartelle e sottocartelle; note e schermate sono segnate sulla barra del lettore ed
   elencate accanto alla trascrizione.
+- Se vuoi registra anche il video della riunione (pochi fotogrammi al secondo, MP4 con l'audio), salva da sola le
+  slide condivise e descrive le schermate con l'AI. Esporta il verbale in Word, filtra per tag e per persona.
 - Traduce, cerca nell'archivio, risponde alle domande sulle registrazioni e permette di tagliare l'audio.
 
 ## Privacy
