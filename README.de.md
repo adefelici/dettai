@@ -46,6 +46,9 @@ Windows geschützt“ anzeigen. Klicke auf **Weitere Informationen** und dann au
   nicht sichtbar.
 - Ordnet Aufnahmen in Ordnern und Unterordnern; Notizen und Bildschirmfotos sind auf der Player-Leiste markiert und
   neben der Transkription aufgelistet.
+- Auf Wunsch nimmt sie auch das Besprechungsvideo auf (wenige Bilder pro Sekunde, MP4 mit Ton), speichert geteilte
+  Folien von selbst und beschreibt Bildschirmfotos mit KI. Exportiert das Protokoll nach Word, filtert nach Tag und
+  Person.
 - Übersetzt, durchsucht das Archiv, beantwortet Fragen zu deinen Aufnahmen und lässt dich das Audio zuschneiden.
 
 ## Datenschutz
