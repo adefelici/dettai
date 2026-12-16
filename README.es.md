@@ -41,6 +41,8 @@ PC». Haz clic en **Más información** y después en **Ejecutar de todas formas
   IA que funciona en el ordenador.
 - Durante una grabación, una superposición movible muestra las últimas frases, con botones para añadir una **nota** o
   hacer una **captura de pantalla** en ese instante exacto. Ninguna de las dos se ve cuando compartes la pantalla.
+- Organiza las grabaciones en carpetas y subcarpetas; notas y capturas están marcadas en la barra del reproductor y
+  listadas junto a la transcripción.
 - Traduce, busca en el archivo, responde a preguntas sobre tus grabaciones y permite recortar el audio.
 
 ## Privacidad
