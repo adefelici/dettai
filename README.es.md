@@ -56,6 +56,15 @@ saber cuál es la última versión.
 - Algo no funciona: [Issues](https://github.com/adefelici/dettai/issues), con la versión (Ajustes → Actualizaciones)
   y lo que estabas haciendo. Por favor, no adjuntes grabaciones ni transcripciones de reuniones reales.
 
+## Avisos
+
+Todo se queda en tu ordenador: el desarrollador no recibe ni trata tus grabaciones y no es responsable ni encargado del
+tratamiento de esos datos. Quien graba debe informar a las personas implicadas, obtener su consentimiento cuando la ley
+lo exija (las huellas de voz son datos biométricos) y cumplir el RGPD y las leyes sobre la grabación de conversaciones.
+Las transcripciones y los resúmenes los genera la IA y pueden contener errores. El software se ofrece gratis «tal cual»,
+sin garantía; en la medida permitida por la ley, el desarrollador no responde de daños ni de pérdidas de datos. El texto
+completo está en la aplicación, en Acerca de → Avisos y condiciones de uso.
+
 ## Créditos
 
 Idea y aplicación original: VerbaAI Recorder, de Nico Emanuelli, para iPhone, iPad y Mac. Versión para Windows: Andrea
