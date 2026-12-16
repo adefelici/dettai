@@ -37,6 +37,10 @@ Fai clic su **Ulteriori informazioni**, poi su **Esegui comunque**.
   quando inizia una call su Teams, Zoom, Webex e altri.
 - Trascrive mentre si parla, riconosce le voci e prepara titolo, riassunto, punti chiave e azioni con un modello AI
   che gira sul computer.
+- Durante una registrazione una sovrimpressione mostra le ultime frasi, con i pulsanti per aggiungere una **nota** o
+  fare una **schermata** in quel punto preciso. Nessuna delle due si vede quando condividi lo schermo.
+- Organizza le registrazioni in cartelle e sottocartelle; note e schermate sono segnate sulla barra del lettore ed
+  elencate accanto alla trascrizione.
 - Traduce, cerca nell'archivio, risponde alle domande sulle registrazioni e permette di tagliare l'audio.
 
 ## Privacy
