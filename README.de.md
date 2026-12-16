@@ -58,6 +58,16 @@ ersten Mal, und die Update-Prüfung: eine anonyme Anfrage an GitHub nach der neu
 - Etwas funktioniert nicht: [Issues](https://github.com/adefelici/dettai/issues), mit der Version (Einstellungen →
   Updates) und dem, was du gerade getan hast. Bitte hänge keine Aufnahmen oder Transkripte echter Besprechungen an.
 
+## Hinweise
+
+Alles bleibt auf deinem Computer: Der Entwickler erhält und verarbeitet deine Aufnahmen nicht und ist weder
+Verantwortlicher noch Auftragsverarbeiter dieser Daten. Wer aufnimmt, muss die Beteiligten informieren, wo gesetzlich
+nötig ihre Einwilligung einholen (Stimmabdrücke sind biometrische Daten) und die DSGVO sowie die Gesetze zur Aufzeichnung
+von Gesprächen einhalten. Transkripte und Zusammenfassungen werden von KI erzeugt und können Fehler enthalten. Die
+Software wird kostenlos „wie besehen“ ohne Gewährleistung bereitgestellt; soweit gesetzlich zulässig, haftet der
+Entwickler nicht für Schäden oder Datenverlust. Den vollständigen Text findest du in der App unter Info → Hinweise und
+Nutzungsbedingungen.
+
 ## Danksagung
 
 Idee und ursprüngliche App: VerbaAI Recorder von Nico Emanuelli, für iPhone, iPad und Mac. Windows-Version: Andrea De
