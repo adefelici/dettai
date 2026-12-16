@@ -39,6 +39,8 @@ The installer is not digitally signed, so on first run Windows may show "Windows
   itself when a call begins on Teams, Zoom, Webex and others.
 - Transcribes while people speak, recognizes voices and prepares title, summary, key points and action items with an
   AI model that runs on the computer.
+- Puts recording first: refining, video, summaries and the other after-call tasks run one at a time, at low
+  priority and with a CPU limit, and stop instantly when a new call starts.
 - During a recording, a movable overlay shows the last sentences, with buttons to add a **note** or take a
   **screenshot** at that exact point. Neither is visible when you share your screen.
 - Organizes recordings in folders and subfolders; notes and screenshots are marked on the player bar and listed
