@@ -41,6 +41,9 @@ protégé votre ordinateur ». Cliquez sur **Informations complémentaires**, pu
   démarrer toute seule quand un appel commence sur Teams, Zoom, Webex et d'autres.
 - Transcrit pendant que l'on parle, reconnaît les voix et prépare titre, résumé, points clés et actions avec un modèle
   d'IA qui tourne sur l'ordinateur.
+- Donne la priorité à l'enregistrement : l'affinage, la vidéo, les résumés et les autres tâches après l'appel
+  passent une à la fois, en basse priorité et avec une limite de processeur, et s'arrêtent immédiatement quand un
+  nouvel appel commence.
 - Pendant un enregistrement, une superposition déplaçable affiche les dernières phrases, avec des boutons pour ajouter
   une **note** ou prendre une **capture d'écran** à cet instant précis. Ni l'une ni l'autre n'est visible quand vous
   partagez votre écran.
