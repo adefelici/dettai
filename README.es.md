@@ -43,6 +43,8 @@ PC». Haz clic en **Más información** y después en **Ejecutar de todas formas
   hacer una **captura de pantalla** en ese instante exacto. Ninguna de las dos se ve cuando compartes la pantalla.
 - Organiza las grabaciones en carpetas y subcarpetas; notas y capturas están marcadas en la barra del reproductor y
   listadas junto a la transcripción.
+- Si quieres, graba también el vídeo de la reunión (pocos fotogramas por segundo, MP4 con audio), guarda sola las
+  diapositivas compartidas y describe las capturas con IA. Exporta el acta a Word, filtra por etiqueta y por persona.
 - Traduce, busca en el archivo, responde a preguntas sobre tus grabaciones y permite recortar el audio.
 
 ## Privacidad
