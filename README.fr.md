@@ -46,6 +46,9 @@ protégé votre ordinateur ». Cliquez sur **Informations complémentaires**, pu
   partagez votre écran.
 - Range les enregistrements dans des dossiers et sous-dossiers ; notes et captures sont marquées sur la barre du
   lecteur et listées à côté de la transcription.
+- Si vous le souhaitez, enregistre aussi la vidéo de la réunion (quelques images par seconde, MP4 avec l'audio),
+  enregistre seule les diapositives partagées et décrit les captures avec l'IA. Exporte le compte rendu en Word, filtre
+  par tag et par personne.
 - Traduit, recherche dans l'archive, répond aux questions sur vos enregistrements et permet de couper l'audio.
 
 ## Confidentialité
