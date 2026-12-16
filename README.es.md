@@ -43,7 +43,8 @@ PC». Haz clic en **Más información** y después en **Ejecutar de todas formas
   hacer una **captura de pantalla** en ese instante exacto. Ninguna de las dos se ve cuando compartes la pantalla.
 - Organiza las grabaciones en carpetas y subcarpetas; notas y capturas están marcadas en la barra del reproductor y
   listadas junto a la transcripción.
-- Si quieres, graba también el vídeo de la reunión (pocos fotogramas por segundo, MP4 con audio), guarda sola las
+- Si quieres, graba también el vídeo de la reunión o de la ventana que elijas (pocos fotogramas por segundo, MP4 con
+  audio, para verlo en la app junto a la transcripción), anota el lugar de las grabaciones, guarda sola las
   diapositivas compartidas y describe las capturas con IA. Exporta el acta a Word, filtra por etiqueta y por persona.
 - Traduce, busca en el archivo, responde a preguntas sobre tus grabaciones y permite recortar el audio.
 
@@ -52,6 +53,9 @@ PC». Haz clic en **Más información** y después en **Ejecutar de todas formas
 La transcripción, las voces, la IA y la traducción funcionan en el ordenador. Lo único que va por la red es la
 descarga de los modelos, la primera vez, y la comprobación de actualizaciones: una petición anónima a GitHub para
 saber cuál es la última versión.
+
+Solo si activas el mapa (opcional), van a OpenStreetMap las teselas del mapa y las coordenadas de las grabaciones,
+nunca su contenido.
 
 ## Comentarios y sugerencias
 
