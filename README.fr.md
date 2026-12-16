@@ -60,6 +60,16 @@ connaître la dernière version.
   (Paramètres → Mises à jour) et ce que vous faisiez. Merci de ne pas joindre d'enregistrements ni de transcriptions
   de vraies réunions.
 
+## Avertissements
+
+Tout reste sur votre ordinateur : le développeur ne reçoit ni ne traite vos enregistrements et n'est ni responsable du
+traitement ni sous-traitant de ces données. La personne qui enregistre doit informer les personnes concernées, recueillir
+leur consentement lorsque la loi l'exige (les empreintes vocales sont des données biométriques) et respecter le RGPD et
+les lois sur l'enregistrement des conversations. Transcriptions et résumés sont générés par l'IA et peuvent contenir des
+erreurs. Le logiciel est fourni gratuitement « en l'état », sans garantie ; dans les limites de la loi, le développeur
+n'est pas responsable des dommages ni des pertes de données. Le texte complet se trouve dans l'application, sous À propos
+→ Avertissements et conditions d'utilisation.
+
 ## Crédits
 
 Idée et application d'origine : VerbaAI Recorder de Nico Emanuelli, pour iPhone, iPad et Mac. Version Windows : Andrea
