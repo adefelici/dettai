@@ -51,6 +51,15 @@ e il controllo degli aggiornamenti: una richiesta anonima a GitHub per sapere qu
 - Qualcosa non funziona: [Issue](https://github.com/adefelici/dettai/issues), con la versione (Impostazioni →
   Aggiornamenti) e cosa stavi facendo. Non allegare registrazioni o trascrizioni di riunioni vere.
 
+## Avvertenze
+
+Tutto resta sul tuo computer: lo sviluppatore non riceve né tratta le tue registrazioni e non è titolare né
+responsabile del trattamento di quei dati. Chi registra risponde dell'informativa alle persone coinvolte, del loro
+consenso dove la legge lo richiede (le impronte vocali sono dati biometrici) e del rispetto del GDPR e delle leggi sulle
+registrazioni delle conversazioni. Trascrizioni e riassunti sono generati dall'AI e possono contenere errori. Il
+software è fornito gratuitamente «così com'è», senza garanzie; nei limiti di legge lo sviluppatore non risponde di danni
+o perdite di dati. Il testo completo è nell'app, in Informazioni → Avvertenze e condizioni d'uso.
+
 ## Crediti
 
 Idea e app originale: VerbaAI Recorder di Nico Emanuelli, per iPhone, iPad e Mac. Versione per Windows: Andrea De
