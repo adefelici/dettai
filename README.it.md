@@ -1,6 +1,6 @@
 # DettAI
 
-🇬🇧 [English](README.md) · 🇮🇹 Italiano
+🇬🇧 [English](README.md) · 🇮🇹 Italiano · 🇫🇷 [Français](README.fr.md) · 🇩🇪 [Deutsch](README.de.md) · 🇪🇸 [Español](README.es.md)
 
 Registra, trascrive e riassume riunioni e call **sul tuo PC Windows**. Audio, testi e impronte vocali non escono
 mai dal computer.
@@ -54,6 +54,6 @@ e il controllo degli aggiornamenti: una richiesta anonima a GitHub per sapere qu
 ## Crediti
 
 Idea e app originale: VerbaAI Recorder di Nico Emanuelli, per iPhone, iPad e Mac. Versione per Windows: Andrea De
-Felici, con Claude di Anthropic. Componenti e licenze sono elencati nell'app, in Informazioni.
+Felici. Componenti e licenze sono elencati nell'app, in Informazioni.
 
 Il codice sorgente non è pubblico: qui ci sono solo le versioni da installare.
