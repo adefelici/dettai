@@ -1,12 +1,12 @@
 # DettAI
 
-🇬🇧 English · 🇮🇹 [Italiano](README.it.md)
+🇬🇧 English · 🇮🇹 [Italiano](README.it.md) · 🇫🇷 [Français](README.fr.md) · 🇩🇪 [Deutsch](README.de.md) · 🇪🇸 [Español](README.es.md)
 
 Records, transcribes and summarizes meetings and calls **on your Windows PC**. Audio, text and voiceprints never
 leave the computer.
 
-> The app interface is in **Italian** for now; English is planned. Transcription, translation and summaries already
-> handle several languages.
+> The app is available in **English, Italian, French, German and Spanish** (Settings → Appearance → App language).
+> Transcription, translation and summaries handle several languages too.
 
 ## Download
 
@@ -52,12 +52,12 @@ first time, and the update check: an anonymous request to GitHub asking for the 
 
 - Ideas, questions and comments: [Discussions](https://github.com/adefelici/dettai/discussions). Every release has
   its own thread under Announcements.
-- Something is broken: [Issues](https://github.com/adefelici/dettai/issues), with the version (Impostazioni →
-  Aggiornamenti) and what you were doing. Please don't attach recordings or transcripts of real meetings.
+- Something is broken: [Issues](https://github.com/adefelici/dettai/issues), with the version (Settings →
+  Updates) and what you were doing. Please don't attach recordings or transcripts of real meetings.
 
 ## Credits
 
 Idea and original app: VerbaAI Recorder by Nico Emanuelli, for iPhone, iPad and Mac. Windows version: Andrea De
-Felici, with Claude by Anthropic. Components and licenses are listed in the app, under Informazioni.
+Felici. Components and licenses are listed in the app, under About.
 
 The source code is not public: this repository only hosts the releases.
