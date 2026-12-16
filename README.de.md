@@ -44,6 +44,8 @@ Windows geschützt“ anzeigen. Klicke auf **Weitere Informationen** und dann au
 - Während der Aufnahme zeigt ein verschiebbares Overlay die letzten Sätze, mit Schaltflächen, um an genau dieser
   Stelle eine **Notiz** hinzuzufügen oder ein **Bildschirmfoto** zu machen. Beides ist beim Teilen deines Bildschirms
   nicht sichtbar.
+- Ordnet Aufnahmen in Ordnern und Unterordnern; Notizen und Bildschirmfotos sind auf der Player-Leiste markiert und
+  neben der Transkription aufgelistet.
 - Übersetzt, durchsucht das Archiv, beantwortet Fragen zu deinen Aufnahmen und lässt dich das Audio zuschneiden.
 
 ## Datenschutz
