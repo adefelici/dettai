@@ -41,6 +41,8 @@ The installer is not digitally signed, so on first run Windows may show "Windows
   AI model that runs on the computer.
 - During a recording, a movable overlay shows the last sentences, with buttons to add a **note** or take a
   **screenshot** at that exact point. Neither is visible when you share your screen.
+- Organizes recordings in folders and subfolders; notes and screenshots are marked on the player bar and listed
+  beside the transcript.
 - Translates, searches the archive, answers questions about your recordings and lets you cut the audio.
 
 ## Privacy
