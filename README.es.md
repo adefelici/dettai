@@ -39,6 +39,8 @@ PC». Haz clic en **Más información** y después en **Ejecutar de todas formas
   cuando comienza una llamada en Teams, Zoom, Webex y otras.
 - Transcribe mientras se habla, reconoce las voces y prepara título, resumen, puntos clave y tareas con un modelo de
   IA que funciona en el ordenador.
+- La grabación va primero: el pulido, el vídeo, los resúmenes y las demás tareas después de la llamada van una a
+  una, con baja prioridad y un límite de CPU, y se detienen al instante cuando empieza una nueva llamada.
 - Durante una grabación, una superposición movible muestra las últimas frases, con botones para añadir una **nota** o
   hacer una **captura de pantalla** en ese instante exacto. Ninguna de las dos se ve cuando compartes la pantalla.
 - Organiza las grabaciones en carpetas y subcarpetas; notas y capturas están marcadas en la barra del reproductor y
