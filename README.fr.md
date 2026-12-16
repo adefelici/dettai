@@ -44,6 +44,8 @@ protégé votre ordinateur ». Cliquez sur **Informations complémentaires**, pu
 - Pendant un enregistrement, une superposition déplaçable affiche les dernières phrases, avec des boutons pour ajouter
   une **note** ou prendre une **capture d'écran** à cet instant précis. Ni l'une ni l'autre n'est visible quand vous
   partagez votre écran.
+- Range les enregistrements dans des dossiers et sous-dossiers ; notes et captures sont marquées sur la barre du
+  lecteur et listées à côté de la transcription.
 - Traduit, recherche dans l'archive, répond aux questions sur vos enregistrements et permet de couper l'audio.
 
 ## Confidentialité
