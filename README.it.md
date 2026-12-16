@@ -1,0 +1,59 @@
+# DettAI
+
+🇬🇧 [English](README.md) · 🇮🇹 Italiano
+
+Registra, trascrive e riassume riunioni e call **sul tuo PC Windows**. Audio, testi e impronte vocali non escono
+mai dal computer.
+
+## Scaricare
+
+Dalla pagina [Releases](https://github.com/adefelici/dettai/releases/latest):
+
+- **DettAI-x.y.z-installazione.exe**: si installa per il tuo utente, senza permessi di amministratore, e si
+  aggiorna da sola.
+- **DettAI-x.y.z-portabile.zip**: si estrae e si avvia `dettai.exe`. Avvisa quando esce una versione nuova.
+
+Serve Windows 10 o 11 a 64 bit. Al primo avvio l'app scarica i modelli: circa 700 MB per la trascrizione, gli altri
+quando servono.
+
+### Verificare il file
+
+Ogni versione ha un file `SHA256SUMS` con le impronte dei file. In PowerShell:
+
+```powershell
+Get-FileHash .\DettAI-x.y.z-installazione.exe -Algorithm SHA256
+```
+
+L'impronta deve essere uguale a quella scritta in `SHA256SUMS`.
+
+### Avviso di Windows
+
+L'installatore non è firmato digitalmente, quindi al primo avvio Windows può mostrare «Windows ha protetto il PC».
+Fai clic su **Ulteriori informazioni**, poi su **Esegui comunque**.
+
+## Cosa fa
+
+- Registra il microfono, l'audio del PC o le call, con te e gli altri su canali separati. Può partire da sola
+  quando inizia una call su Teams, Zoom, Webex e altri.
+- Trascrive mentre si parla, riconosce le voci e prepara titolo, riassunto, punti chiave e azioni con un modello AI
+  che gira sul computer.
+- Traduce, cerca nell'archivio, risponde alle domande sulle registrazioni e permette di tagliare l'audio.
+
+## Privacy
+
+Trascrizione, voci, AI e traduzione girano sul computer. In rete vanno solo lo scarico dei modelli, la prima volta,
+e il controllo degli aggiornamenti: una richiesta anonima a GitHub per sapere qual è l'ultima versione.
+
+## Commenti e suggerimenti
+
+- Idee, domande e commenti: [Discussioni](https://github.com/adefelici/dettai/discussions). Ogni versione ha la sua
+  discussione negli Annunci.
+- Qualcosa non funziona: [Issue](https://github.com/adefelici/dettai/issues), con la versione (Impostazioni →
+  Aggiornamenti) e cosa stavi facendo. Non allegare registrazioni o trascrizioni di riunioni vere.
+
+## Crediti
+
+Idea e app originale: VerbaAI Recorder di Nico Emanuelli, per iPhone, iPad e Mac. Versione per Windows: Andrea De
+Felici, con Claude di Anthropic. Componenti e licenze sono elencati nell'app, in Informazioni.
+
+Il codice sorgente non è pubblico: qui ci sono solo le versioni da installare.
