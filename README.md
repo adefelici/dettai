@@ -43,7 +43,8 @@ The installer is not digitally signed, so on first run Windows may show "Windows
   **screenshot** at that exact point. Neither is visible when you share your screen.
 - Organizes recordings in folders and subfolders; notes and screenshots are marked on the player bar and listed
   beside the transcript.
-- Optionally records a video of the meeting (a few frames per second, MP4 with audio), saves shared slides by
+- Optionally records a video of the meeting or of a window you choose (a few frames per second, MP4 with audio, to
+  watch in the app alongside the transcript), notes where recordings were made, saves shared slides by
   itself and describes screenshots with AI. Exports minutes to Word, filters by tag and by person.
 - Translates, searches the archive, answers questions about your recordings and lets you cut the audio.
 
@@ -51,6 +52,9 @@ The installer is not digitally signed, so on first run Windows may show "Windows
 
 Transcription, voices, AI and translation run on the computer. The only network traffic is the model download, the
 first time, and the update check: an anonymous request to GitHub asking for the latest version.
+
+Only if you turn on the map (optional), map tiles and the coordinates of recordings (never their content) go to
+OpenStreetMap.
 
 ## Comments and suggestions
 
