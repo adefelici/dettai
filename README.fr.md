@@ -1,0 +1,68 @@
+# DettAI
+
+🇬🇧 [English](README.md) · 🇮🇹 [Italiano](README.it.md) · 🇫🇷 Français · 🇩🇪 [Deutsch](README.de.md) · 🇪🇸 [Español](README.es.md)
+
+Enregistre, transcrit et résume réunions et appels **sur votre PC Windows**. L'audio, les textes et les empreintes
+vocales ne quittent jamais l'ordinateur.
+
+> L'application est disponible en **anglais, italien, français, allemand et espagnol** (Paramètres → Apparence →
+> Langue de l'application). La transcription, la traduction et les résumés gèrent aussi plusieurs langues.
+
+## Télécharger
+
+Depuis la page [Releases](https://github.com/adefelici/dettai/releases/latest) :
+
+- **DettAI-x.y.z-installazione.exe** : s'installe pour votre utilisateur, sans droits d'administrateur, et se met à
+  jour toute seule.
+- **DettAI-x.y.z-portabile.zip** : à décompresser, puis lancez `dettai.exe`. Elle vous prévient quand une nouvelle
+  version est disponible.
+
+Windows 10 ou 11 en 64 bits requis. Au premier démarrage, l'application télécharge ses modèles : environ 700 Mo pour
+la transcription, les autres au moment où ils servent.
+
+### Vérifier le fichier
+
+Chaque version contient un fichier `SHA256SUMS` avec les empreintes de ses fichiers. Dans PowerShell :
+
+```powershell
+Get-FileHash .\DettAI-x.y.z-installazione.exe -Algorithm SHA256
+```
+
+L'empreinte doit être identique à celle inscrite dans `SHA256SUMS`.
+
+### Avertissement de Windows
+
+Le programme d'installation n'est pas signé numériquement : au premier lancement, Windows peut afficher « Windows a
+protégé votre ordinateur ». Cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+
+## Ce que fait DettAI
+
+- Enregistre le microphone, l'audio du PC ou les appels, avec vous et les autres sur des canaux séparés. Elle peut
+  démarrer toute seule quand un appel commence sur Teams, Zoom, Webex et d'autres.
+- Transcrit pendant que l'on parle, reconnaît les voix et prépare titre, résumé, points clés et actions avec un modèle
+  d'IA qui tourne sur l'ordinateur.
+- Pendant un enregistrement, une superposition déplaçable affiche les dernières phrases, avec des boutons pour ajouter
+  une **note** ou prendre une **capture d'écran** à cet instant précis. Ni l'une ni l'autre n'est visible quand vous
+  partagez votre écran.
+- Traduit, recherche dans l'archive, répond aux questions sur vos enregistrements et permet de couper l'audio.
+
+## Confidentialité
+
+La transcription, les voix, l'IA et la traduction tournent sur l'ordinateur. Le seul trafic réseau est le
+téléchargement des modèles, la première fois, et la recherche de mises à jour : une requête anonyme à GitHub pour
+connaître la dernière version.
+
+## Commentaires et suggestions
+
+- Idées, questions et commentaires : [Discussions](https://github.com/adefelici/dettai/discussions). Chaque version a
+  son propre fil dans Announcements.
+- Quelque chose ne fonctionne pas : [Issues](https://github.com/adefelici/dettai/issues), en indiquant la version
+  (Paramètres → Mises à jour) et ce que vous faisiez. Merci de ne pas joindre d'enregistrements ni de transcriptions
+  de vraies réunions.
+
+## Crédits
+
+Idée et application d'origine : VerbaAI Recorder de Nico Emanuelli, pour iPhone, iPad et Mac. Version Windows : Andrea
+De Felici. Les composants et leurs licences sont listés dans l'application, sous À propos.
+
+Le code source n'est pas public : ce dépôt ne contient que les versions à installer.
