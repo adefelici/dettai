@@ -46,7 +46,8 @@ protégé votre ordinateur ». Cliquez sur **Informations complémentaires**, pu
   partagez votre écran.
 - Range les enregistrements dans des dossiers et sous-dossiers ; notes et captures sont marquées sur la barre du
   lecteur et listées à côté de la transcription.
-- Si vous le souhaitez, enregistre aussi la vidéo de la réunion (quelques images par seconde, MP4 avec l'audio),
+- Si vous le souhaitez, enregistre aussi la vidéo de la réunion ou de la fenêtre choisie (quelques images par seconde,
+  MP4 avec l'audio, à revoir dans l'application avec la transcription), note le lieu des enregistrements,
   enregistre seule les diapositives partagées et décrit les captures avec l'IA. Exporte le compte rendu en Word, filtre
   par tag et par personne.
 - Traduit, recherche dans l'archive, répond aux questions sur vos enregistrements et permet de couper l'audio.
@@ -56,6 +57,9 @@ protégé votre ordinateur ». Cliquez sur **Informations complémentaires**, pu
 La transcription, les voix, l'IA et la traduction tournent sur l'ordinateur. Le seul trafic réseau est le
 téléchargement des modèles, la première fois, et la recherche de mises à jour : une requête anonyme à GitHub pour
 connaître la dernière version.
+
+Seulement si vous activez la carte (facultative), les tuiles et les coordonnées des enregistrements (jamais leur
+contenu) passent par OpenStreetMap.
 
 ## Commentaires et suggestions
 
