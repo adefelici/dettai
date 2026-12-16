@@ -41,7 +41,8 @@ Fai clic su **Ulteriori informazioni**, poi su **Esegui comunque**.
   fare una **schermata** in quel punto preciso. Nessuna delle due si vede quando condividi lo schermo.
 - Organizza le registrazioni in cartelle e sottocartelle; note e schermate sono segnate sulla barra del lettore ed
   elencate accanto alla trascrizione.
-- Se vuoi registra anche il video della riunione (pochi fotogrammi al secondo, MP4 con l'audio), salva da sola le
+- Se vuoi registra anche il video della riunione o della finestra che scegli (pochi fotogrammi al secondo, MP4 con
+  l'audio, da rivedere nell'app insieme alla trascrizione), segna il luogo delle registrazioni, salva da sola le
   slide condivise e descrive le schermate con l'AI. Esporta il verbale in Word, filtra per tag e per persona.
 - Traduce, cerca nell'archivio, risponde alle domande sulle registrazioni e permette di tagliare l'audio.
 
@@ -49,6 +50,9 @@ Fai clic su **Ulteriori informazioni**, poi su **Esegui comunque**.
 
 Trascrizione, voci, AI e traduzione girano sul computer. In rete vanno solo lo scarico dei modelli, la prima volta,
 e il controllo degli aggiornamenti: una richiesta anonima a GitHub per sapere qual è l'ultima versione.
+
+Solo se accendi la mappa (facoltativa), vanno a OpenStreetMap i riquadri della mappa e le coordinate delle
+registrazioni, mai il loro contenuto.
 
 ## Commenti e suggerimenti
 
