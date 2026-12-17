@@ -1,3 +1,5 @@
+<p align="center"><img src="dettai-logo.png" width="128" alt="DettAI"></p>
+
 # DettAI
 
 🇬🇧 [English](README.md) · 🇮🇹 [Italiano](README.it.md) · 🇫🇷 [Français](README.fr.md) · 🇩🇪 [Deutsch](README.de.md) · 🇪🇸 Español
