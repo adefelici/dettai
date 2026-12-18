@@ -66,6 +66,17 @@ connaître la dernière version.
 Seulement si vous activez la carte (facultative), les tuiles et les coordonnées des enregistrements (jamais leur
 contenu) passent par OpenStreetMap.
 
+### Reconnaissance des voix
+
+DettAI sépare les voix d'un enregistrement (« Personne 1 », « Personne 2 »). La reconnaissance des personnes auxquelles vous donnez un nom est **désactivée par défaut** : on l'active dans Paramètres → Transcription → « Reconnaître les personnes à leur voix », seulement après une feuille de consentement.
+
+- **Ce qui est créé** : pour chaque voix reconnue, une « empreinte vocale », une suite de nombres qui décrit la voix, pas l'audio. Ce sont des données biométriques.
+- **Où elles restent** : uniquement sur votre PC ; le calcul et la comparaison se font sur le PC et le développeur ne les reçoit jamais.
+- **Combien de temps** : tant que la personne fait partie des voix connues ; une personne non reconnue depuis 12 mois est oubliée automatiquement. Les voix sans nom ne conservent pas leur empreinte.
+- **Comment les supprimer** : Voix → « Oublier » (y compris dans les enregistrements) ou « Oublier toutes les voix » ; désactiver la reconnaissance les supprime toutes.
+- **Ce que nous ne faisons pas** : aucun autre usage, aucune déduction d'émotions, d'âge ou de sexe, aucun entraînement de modèles.
+- **Consentement** : avant de donner un nom à la voix d'une autre personne, il faut son consentement (au travail, aussi celui de l'organisation). Informez les participants que vous enregistrez.
+
 ## Commentaires et suggestions
 
 - Idées, questions et commentaires : [Discussions](https://github.com/adefelici/dettai/discussions). Chaque version a
@@ -73,12 +84,14 @@ contenu) passent par OpenStreetMap.
 - Quelque chose ne fonctionne pas : [Issues](https://github.com/adefelici/dettai/issues), en indiquant la version
   (Paramètres → Mises à jour) et ce que vous faisiez. Merci de ne pas joindre d'enregistrements ni de transcriptions
   de vraies réunions.
+- Depuis l'application (à partir de la 0.8.14) : menu → **Signaler ou suggérer** : avec **Envoyer**, elle arrive en
+  privé à l'équipe de DettAI, sans compte et sans nom ; ou bien la page s'ouvre ici sur GitHub, déjà remplie.
 
 ## Avertissements
 
 Tout reste sur votre ordinateur : le développeur ne reçoit ni ne traite vos enregistrements et n'est ni responsable du
 traitement ni sous-traitant de ces données. La personne qui enregistre doit informer les personnes concernées, recueillir
-leur consentement lorsque la loi l'exige (les empreintes vocales sont des données biométriques) et respecter le RGPD et
+leur consentement lorsque la loi l'exige (les empreintes vocales, créées seulement si vous activez la reconnaissance des personnes, sont des données biométriques) et respecter le RGPD et
 les lois sur l'enregistrement des conversations. Transcriptions et résumés sont générés par l'IA et peuvent contenir des
 erreurs. Le logiciel est fourni gratuitement « en l'état », sans garantie ; dans les limites de la loi, le développeur
 n'est pas responsable des dommages ni des pertes de données. Le texte complet se trouve dans l'application, sous À propos
