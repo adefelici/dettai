@@ -58,18 +58,31 @@ e il controllo degli aggiornamenti: una richiesta anonima a GitHub per sapere qu
 Solo se accendi la mappa (facoltativa), vanno a OpenStreetMap i riquadri della mappa e le coordinate delle
 registrazioni, mai il loro contenuto.
 
+### Riconoscimento delle voci
+
+DettAI separa le voci di una registrazione («Persona 1», «Persona 2»). Il riconoscimento delle persone a cui dai un nome è **spento di partenza**: si accende da Impostazioni → Trascrizione → «Riconosci le persone dalla voce», solo dopo un foglio di consenso.
+
+- **Cosa si crea**: per ogni voce riconosciuta un'«impronta vocale», una sequenza di numeri che descrive la voce, non l'audio. Sono dati biometrici.
+- **Dove restano**: solo sul tuo PC; calcolo e confronto avvengono sul PC e lo sviluppatore non le riceve mai.
+- **Per quanto**: finché la persona è tra le voci note; una persona non riconosciuta da 12 mesi si dimentica da sola. Le voci senza nome non conservano l'impronta.
+- **Come cancellarle**: Voci → «Dimentica» (anche dalle registrazioni) o «Dimentica tutte le voci»; spegnere il riconoscimento le cancella tutte.
+- **Cosa non facciamo**: nessun altro uso, nessuna deduzione di emozioni, età o sesso, nessun addestramento di modelli.
+- **Consenso**: prima di dare il nome alla voce di un'altra persona serve il suo consenso (al lavoro anche quello dell'organizzazione). Informa i partecipanti che registri.
+
 ## Commenti e suggerimenti
 
 - Idee, domande e commenti: [Discussioni](https://github.com/adefelici/dettai/discussions). Ogni versione ha la sua
   discussione negli Annunci.
 - Qualcosa non funziona: [Issue](https://github.com/adefelici/dettai/issues), con la versione (Impostazioni →
   Aggiornamenti) e cosa stavi facendo. Non allegare registrazioni o trascrizioni di riunioni vere.
+- Dall'app (dalla 0.8.14): menu → **Segnala o suggerisci**: con **Invia** arriva in privato a chi sviluppa DettAI,
+  senza account e senza nome; oppure si apre qui su GitHub già compilata.
 
 ## Avvertenze
 
 Tutto resta sul tuo computer: lo sviluppatore non riceve né tratta le tue registrazioni e non è titolare né
 responsabile del trattamento di quei dati. Chi registra risponde dell'informativa alle persone coinvolte, del loro
-consenso dove la legge lo richiede (le impronte vocali sono dati biometrici) e del rispetto del GDPR e delle leggi sulle
+consenso dove la legge lo richiede (le impronte vocali, create solo se accendi il riconoscimento delle persone, sono dati biometrici) e del rispetto del GDPR e delle leggi sulle
 registrazioni delle conversazioni. Trascrizioni e riassunti sono generati dall'AI e possono contenere errori. Il
 software è fornito gratuitamente «così com'è», senza garanzie; nei limiti di legge lo sviluppatore non risponde di danni
 o perdite di dati. Il testo completo è nell'app, in Informazioni → Avvertenze e condizioni d'uso.
