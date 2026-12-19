@@ -60,7 +60,7 @@ registrazioni, mai il loro contenuto.
 
 ### Riconoscimento delle voci
 
-DettAI separa le voci di una registrazione («Persona 1», «Persona 2»). Il riconoscimento delle persone a cui dai un nome è **spento di partenza**: si accende da Impostazioni → Trascrizione → «Riconosci le persone dalla voce», solo dopo un foglio di consenso.
+DettAI separa le voci di una registrazione («Persona 1», «Persona 2»). Il riconoscimento delle persone a cui dai un nome è **spento di partenza**: si accende da Impostazioni → Trascrizione e voci → Voci → «Riconosci le persone dalla voce», solo dopo un foglio di consenso.
 
 - **Cosa si crea**: per ogni voce riconosciuta un'«impronta vocale», una sequenza di numeri che descrive la voce, non l'audio. Sono dati biometrici.
 - **Dove restano**: solo sul tuo PC; calcolo e confronto avvengono sul PC e lo sviluppatore non le riceve mai.
@@ -74,8 +74,8 @@ DettAI separa le voci di una registrazione («Persona 1», «Persona 2»). Il ri
 - Idee, domande e commenti: [Discussioni](https://github.com/adefelici/dettai/discussions). Ogni versione ha la sua
   discussione negli Annunci.
 - Qualcosa non funziona: [Issue](https://github.com/adefelici/dettai/issues), con la versione (Impostazioni →
-  Aggiornamenti) e cosa stavi facendo. Non allegare registrazioni o trascrizioni di riunioni vere.
-- Dall'app (dalla 0.8.14): menu → **Segnala o suggerisci**: con **Invia** arriva in privato a chi sviluppa DettAI,
+  Aiuto e aggiornamenti) e cosa stavi facendo. Non allegare registrazioni o trascrizioni di riunioni vere.
+- Dall'app (dalla 0.8.14): Impostazioni → Aiuto e aggiornamenti → **Segnala o suggerisci**: con **Invia** arriva in privato a chi sviluppa DettAI,
   senza account e senza nome; oppure si apre qui su GitHub già compilata.
 
 ## Avvertenze
@@ -85,7 +85,7 @@ responsabile del trattamento di quei dati. Chi registra risponde dell'informativ
 consenso dove la legge lo richiede (le impronte vocali, create solo se accendi il riconoscimento delle persone, sono dati biometrici) e del rispetto del GDPR e delle leggi sulle
 registrazioni delle conversazioni. Trascrizioni e riassunti sono generati dall'AI e possono contenere errori. Il
 software è fornito gratuitamente «così com'è», senza garanzie; nei limiti di legge lo sviluppatore non risponde di danni
-o perdite di dati. Il testo completo è nell'app, in Informazioni → Avvertenze e condizioni d'uso.
+o perdite di dati. Il testo completo è nell'app, in Impostazioni → Dati e privacy → Avvertenze e condizioni d'uso.
 
 ## Crediti
 
