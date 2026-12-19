@@ -64,7 +64,7 @@ DettAI separa le voci di una registrazione («Persona 1», «Persona 2»). Il ri
 
 - **Cosa si crea**: per ogni voce riconosciuta un'«impronta vocale», una sequenza di numeri che descrive la voce, non l'audio. Sono dati biometrici.
 - **Dove restano**: solo sul tuo PC; calcolo e confronto avvengono sul PC e lo sviluppatore non le riceve mai.
-- **Per quanto**: finché la persona è tra le voci note; una persona non riconosciuta da 12 mesi si dimentica da sola. Le voci senza nome non conservano l'impronta.
+- **Per quanto**: finché la persona è tra le voci note; in Impostazioni → Trascrizione e voci → Voci scegli dopo quanto si dimentica una persona non sentita (7 giorni di partenza, 30 giorni, 3 mesi, 12 mesi) e per quanto restano le impronte delle voci senza nome (Subito, 1 giorno, 7 giorni di partenza, 30 giorni), così puoi riconoscerle e dare loro un nome in «Da riconoscere». Una registrazione consolidata perde subito tutte le impronte delle sue voci.
 - **Come cancellarle**: Voci → «Dimentica» (anche dalle registrazioni) o «Dimentica tutte le voci»; spegnere il riconoscimento le cancella tutte.
 - **Cosa non facciamo**: nessun altro uso, nessuna deduzione di emozioni, età o sesso, nessun addestramento di modelli.
 - **Consenso**: prima di dare il nome alla voce di un'altra persona serve il suo consenso (al lavoro anche quello dell'organizzazione). Informa i partecipanti che registri.
