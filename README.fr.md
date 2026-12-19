@@ -39,23 +39,32 @@ protégé votre ordinateur ». Cliquez sur **Informations complémentaires**, pu
 
 ## Ce que fait DettAI
 
-- Enregistre le microphone, l'audio du PC ou les appels, avec vous et les autres sur des canaux séparés. Elle peut
-  démarrer toute seule quand un appel commence sur Teams, Zoom, Webex et d'autres.
-- Transcrit pendant que l'on parle, reconnaît les voix et prépare titre, résumé, points clés et actions avec un modèle
-  d'IA qui tourne sur l'ordinateur.
-- Donne la priorité à l'enregistrement : l'affinage, la vidéo, les résumés et les autres tâches après l'appel
-  passent une à la fois, en basse priorité et avec une limite de processeur, et s'arrêtent immédiatement quand un
-  nouvel appel commence.
-- Pendant un enregistrement, une superposition déplaçable affiche les dernières phrases, avec des boutons pour ajouter
-  une **note** ou prendre une **capture d'écran** à cet instant précis. Ni l'une ni l'autre n'est visible quand vous
-  partagez votre écran.
-- Range les enregistrements dans des dossiers et sous-dossiers ; notes et captures sont marquées sur la barre du
-  lecteur et listées à côté de la transcription.
-- Si vous le souhaitez, enregistre aussi la vidéo de la réunion ou de la fenêtre choisie (quelques images par seconde,
-  MP4 avec l'audio, à revoir dans l'application avec la transcription), note le lieu des enregistrements,
-  enregistre seule les diapositives partagées et décrit les captures avec l'IA. Exporte le compte rendu en Word, filtre
-  par tag et par personne.
-- Traduit, recherche dans l'archive, répond aux questions sur vos enregistrements et permet de couper l'audio.
+- **Enregistre** le microphone, l'audio du PC ou les appels, avec vous et les autres sur des canaux séparés. Elle
+  peut démarrer toute seule quand un appel commence sur Teams, Zoom, Webex et d'autres. L'enregistrement a toujours
+  la priorité : les autres tâches passent une à la fois, en basse priorité, et s'arrêtent immédiatement quand un
+  appel démarre.
+- **Transcrit** pendant que l'on parle, sépare les voix et, si vous l'activez, reconnaît les personnes. Un
+  vocabulaire écrit les noms et les sigles comme vous le voulez.
+- **Résume** avec un modèle d'IA qui tourne sur l'ordinateur : titre, résumé, points clés, décisions et actions
+  avec la personne qui doit les faire. L'IA peut être désactivée ; la page des modèles indique celui qui est
+  recommandé pour votre PC.
+- **Aujourd'hui et Semaine** : les enregistrements du jour et les actions ouvertes à cocher une fois faites, plus
+  la synthèse de la semaine. Calendrier, carte des lieux, dossiers et filtres par tag et par personne.
+- **Demander à DettAI** : des questions sur un enregistrement ou sur toute l'archive, et des commandes en langage
+  courant (ouvrir, exporter, revoir, régler...).
+- **Pendant l'enregistrement**, une superposition affiche les dernières phrases, avec des boutons pour ajouter une
+  **note** ou prendre une **capture d'écran** à cet instant précis. Elle n'est pas visible quand vous partagez
+  votre écran.
+- **Vidéo et diapositives**, si vous le souhaitez : la vidéo de la réunion (fixée sur la fenêtre de l'appel, ou sur
+  la source que vous choisissez), les diapositives partagées enregistrées automatiquement et décrites par l'IA.
+- **Revoir en plein écran** : la vidéo, les diapositives dans une petite fenêtre déplaçable, les sous-titres avec
+  qui parle, les notes, les actions et les décisions à leur moment, le résumé sur le côté.
+- **Exporte** en Markdown, texte, sous-titres VTT et compte rendu Word, et **au format DettAI** pour transmettre un
+  enregistrement complet à un collègue, sans empreintes vocales. **Importe** les enregistrements de Teams (MP4 avec
+  la transcription VTT) et les fichiers DettAI.
+- **Filtre des grossièretés** facultatif : *** dans le texte et dans les exportations, un bip à l'écoute.
+- Traduit, recherche dans l'archive, coupe et améliore l'audio. En italien, anglais, français, allemand et
+  espagnol.
 
 ## Confidentialité
 
