@@ -37,20 +37,28 @@ The installer is not digitally signed, so on first run Windows may show "Windows
 
 ## What it does
 
-- Records the microphone, the PC audio or calls, with you and the others on separate channels. It can start by
-  itself when a call begins on Teams, Zoom, Webex and others.
-- Transcribes while people speak, recognizes voices and prepares title, summary, key points and action items with an
-  AI model that runs on the computer.
-- Puts recording first: refining, video, summaries and the other after-call tasks run one at a time, at low
-  priority and with a CPU limit, and stop instantly when a new call starts.
-- During a recording, a movable overlay shows the last sentences, with buttons to add a **note** or take a
-  **screenshot** at that exact point. Neither is visible when you share your screen.
-- Organizes recordings in folders and subfolders; notes and screenshots are marked on the player bar and listed
-  beside the transcript.
-- Optionally records a video of the meeting or of a window you choose (a few frames per second, MP4 with audio, to
-  watch in the app alongside the transcript), notes where recordings were made, saves shared slides by
-  itself and describes screenshots with AI. Exports minutes to Word, filters by tag and by person.
-- Translates, searches the archive, answers questions about your recordings and lets you cut the audio.
+- **Records** the microphone, the PC audio or calls, with you and the others on separate channels. It can start by
+  itself when a call begins on Teams, Zoom, Webex and others. Recording always comes first: the other tasks run one
+  at a time, at low priority, and stop instantly when a call starts.
+- **Transcribes** while people speak, separates the voices and, if you turn it on, recognizes who is who. A
+  vocabulary writes names and acronyms the way you want them.
+- **Summarizes** with an AI model that runs on the computer: title, summary, key points, decisions and action items
+  with who has to do them. The AI can be turned off; the models page shows the one recommended for your PC.
+- **Today and Week**: the day's recordings and the open actions to tick off as done, plus the summary of the week.
+  Calendar, map of places, folders and filters by tag and person.
+- **Ask DettAI**: questions about one recording or the whole archive, and commands in plain words (open, export,
+  review, set...).
+- **During the recording** an overlay shows the last sentences, with buttons to add a **note** or take a
+  **screenshot** at that exact point. It is not visible when you share your screen.
+- **Video and slides**, if you want them: the video of the meeting (fixed on the call window, or on the source you
+  choose), the shared slides saved automatically and described by the AI.
+- **Review in full screen**: the video, the slides in a small movable window, the subtitles with who is speaking,
+  notes, actions and decisions at their moment, the summary at the side.
+- **Export** to Markdown, text, VTT subtitles and Word minutes, and **in DettAI format** to hand a complete
+  recording to a colleague, without voice prints. **Import** Teams recordings (MP4 with the VTT transcript) and
+  DettAI files.
+- Optional **profanity filter**: *** in the text and in exports, a beep when listening.
+- Translates, searches the archive, cuts and improves the audio. In Italian, English, French, German and Spanish.
 
 ## Privacy
 
