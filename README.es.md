@@ -37,20 +37,28 @@ PC». Haz clic en **Más información** y después en **Ejecutar de todas formas
 
 ## Qué hace
 
-- Graba el micrófono, el audio del PC o las llamadas, contigo y los demás en canales separados. Puede empezar sola
-  cuando comienza una llamada en Teams, Zoom, Webex y otras.
-- Transcribe mientras se habla, reconoce las voces y prepara título, resumen, puntos clave y tareas con un modelo de
-  IA que funciona en el ordenador.
-- La grabación va primero: el pulido, el vídeo, los resúmenes y las demás tareas después de la llamada van una a
-  una, con baja prioridad y un límite de CPU, y se detienen al instante cuando empieza una nueva llamada.
-- Durante una grabación, una superposición movible muestra las últimas frases, con botones para añadir una **nota** o
-  hacer una **captura de pantalla** en ese instante exacto. Ninguna de las dos se ve cuando compartes la pantalla.
-- Organiza las grabaciones en carpetas y subcarpetas; notas y capturas están marcadas en la barra del reproductor y
-  listadas junto a la transcripción.
-- Si quieres, graba también el vídeo de la reunión o de la ventana que elijas (pocos fotogramas por segundo, MP4 con
-  audio, para verlo en la app junto a la transcripción), anota el lugar de las grabaciones, guarda sola las
-  diapositivas compartidas y describe las capturas con IA. Exporta el acta a Word, filtra por etiqueta y por persona.
-- Traduce, busca en el archivo, responde a preguntas sobre tus grabaciones y permite recortar el audio.
+- **Graba** el micrófono, el audio del PC o las llamadas, contigo y los demás en canales separados. Puede empezar
+  sola cuando comienza una llamada en Teams, Zoom, Webex y otras. La grabación siempre tiene prioridad: las demás
+  tareas van una a una, con baja prioridad, y se detienen al instante cuando empieza una llamada.
+- **Transcribe** mientras se habla, separa las voces y, si lo activas, reconoce a las personas. Un vocabulario
+  escribe nombres y siglas como tú quieras.
+- **Resume** con un modelo de IA que funciona en el ordenador: título, resumen, puntos clave, decisiones y tareas
+  con quién debe hacerlas. La IA se puede apagar; en la página de modelos aparece el recomendado para tu PC.
+- **Hoy y Semana**: las grabaciones del día y las tareas abiertas para marcar como hechas, más la síntesis de la
+  semana. Calendario, mapa de lugares, carpetas y filtros por etiqueta y persona.
+- **Preguntar a DettAI**: preguntas sobre una grabación o sobre todo el archivo, y órdenes con palabras normales
+  (abrir, exportar, revisar, ajustar...).
+- **Durante la grabación**, una superposición muestra las últimas frases, con botones para añadir una **nota** o
+  hacer una **captura de pantalla** en ese instante exacto. No se ve cuando compartes la pantalla.
+- **Vídeo y diapositivas**, si quieres: el vídeo de la reunión (fijo en la ventana de la llamada, o en la fuente
+  que elijas), las diapositivas compartidas guardadas solas y descritas por la IA.
+- **Revisar a pantalla completa**: el vídeo, las diapositivas en una ventanita movible, los subtítulos con quien
+  habla, notas, tareas y decisiones en su momento, el resumen al lado.
+- **Exporta** a Markdown, texto, subtítulos VTT y acta de Word, y **en formato DettAI** para pasar una grabación
+  completa a un compañero, sin huellas de voz. **Importa** las grabaciones de Teams (MP4 con la transcripción VTT)
+  y los archivos DettAI.
+- **Filtro de palabrotas** opcional: *** en el texto y en las exportaciones, un pitido al escuchar.
+- Traduce, busca en el archivo, recorta y mejora el audio. En italiano, inglés, francés, alemán y español.
 
 ## Privacidad
 
