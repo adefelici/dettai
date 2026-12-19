@@ -68,11 +68,11 @@ contenu) passent par OpenStreetMap.
 
 ### Reconnaissance des voix
 
-DettAI sépare les voix d'un enregistrement (« Personne 1 », « Personne 2 »). La reconnaissance des personnes auxquelles vous donnez un nom est **désactivée par défaut** : on l'active dans Paramètres → Transcription et voix → Voix → « Reconnaître les personnes à leur voix », seulement après une feuille de consentement.
+DettAI sépare les voix d'un enregistrement (« Personne 1 », « Personne 2 »). La reconnaissance des personnes auxquelles vous donnez un nom est **désactivée par défaut** : on l'active dans Paramètres → Données et confidentialité → Empreintes vocales → « Reconnaître les personnes à leur voix », seulement après une feuille de consentement.
 
 - **Ce qui est créé** : pour chaque voix reconnue, une « empreinte vocale », une suite de nombres qui décrit la voix, pas l'audio. Ce sont des données biométriques.
 - **Où elles restent** : uniquement sur votre PC ; le calcul et la comparaison se font sur le PC et le développeur ne les reçoit jamais.
-- **Combien de temps** : tant que la personne fait partie des voix connues ; dans Paramètres → Transcription et voix → Voix, vous choisissez après combien de temps une personne non entendue est oubliée (7 jours par défaut, 30 jours, 3 mois, 12 mois) et combien de temps les empreintes des voix sans nom sont gardées (Tout de suite, 1 jour, 7 jours par défaut, 30 jours), pour pouvoir les reconnaître et leur donner un nom dans « À identifier ». Un enregistrement consolidé perd tout de suite toutes les empreintes de ses voix.
+- **Combien de temps** : tant que la personne fait partie des voix connues ; dans Paramètres → Données et confidentialité → Empreintes vocales, vous choisissez après combien de temps une personne non entendue est oubliée (7 jours par défaut, 30 jours, 3 mois, 12 mois) et combien de temps les empreintes des voix sans nom sont gardées (Tout de suite, 1 jour, 7 jours par défaut, 30 jours), pour pouvoir les reconnaître et leur donner un nom dans « À identifier ». Un enregistrement consolidé perd tout de suite toutes les empreintes de ses voix.
 - **Comment les supprimer** : Voix → « Oublier » (y compris dans les enregistrements) ou « Oublier toutes les voix » ; désactiver la reconnaissance les supprime toutes.
 - **Ce que nous ne faisons pas** : aucun autre usage, aucune déduction d'émotions, d'âge ou de sexe, aucun entraînement de modèles.
 - **Consentement** : avant de donner un nom à la voix d'une autre personne, il faut son consentement (au travail, aussi celui de l'organisation). Informez les participants que vous enregistrez.
@@ -84,7 +84,7 @@ DettAI sépare les voix d'un enregistrement (« Personne 1 », « Personne 2 »)
 - Quelque chose ne fonctionne pas : [Issues](https://github.com/adefelici/dettai/issues), en indiquant la version
   (Paramètres → Aide et mises à jour) et ce que vous faisiez. Merci de ne pas joindre d'enregistrements ni de transcriptions
   de vraies réunions.
-- Depuis l'application (à partir de la 0.8.14) : Paramètres → Aide et mises à jour → **Signaler ou suggérer** : avec **Envoyer**, elle arrive en
+- Depuis l'application (à partir de la 0.8.14) : Paramètres → **Signaler ou suggérer** : avec **Envoyer**, elle arrive en
   privé à l'équipe de DettAI, sans compte et sans nom ; ou bien la page s'ouvre ici sur GitHub, déjà remplie.
 
 ## Avertissements
