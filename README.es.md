@@ -67,7 +67,7 @@ DettAI separa las voces de una grabación («Persona 1», «Persona 2»). El rec
 
 - **Qué se crea**: para cada voz reconocida una «huella de voz», una secuencia de números que describe la voz, no el audio. Son datos biométricos.
 - **Dónde se quedan**: solo en tu PC; el cálculo y la comparación se hacen en el PC y el desarrollador nunca las recibe.
-- **Por cuánto tiempo**: mientras la persona esté entre las voces conocidas; una persona no reconocida durante 12 meses se olvida sola. Las voces sin nombre no conservan la huella.
+- **Por cuánto tiempo**: mientras la persona esté entre las voces conocidas; en Ajustes → Transcripción y voces → Voces eliges tras cuánto tiempo se olvida a una persona no oída (7 días de entrada, 30 días, 3 meses, 12 meses) y cuánto se conservan las huellas de las voces sin nombre (Enseguida, 1 día, 7 días de entrada, 30 días), para poder reconocerlas y ponerles nombre en «Por identificar». Una grabación consolidada pierde enseguida todas las huellas de sus voces.
 - **Cómo borrarlas**: Voces → «Olvidar» (también de las grabaciones) u «Olvidar todas las voces»; desactivar el reconocimiento las borra todas.
 - **Lo que no hacemos**: ningún otro uso, ninguna deducción de emociones, edad o sexo, ningún entrenamiento de modelos.
 - **Consentimiento**: antes de poner nombre a la voz de otra persona hace falta su consentimiento (en el trabajo, también el de la organización). Informa a los participantes de que estás grabando.
