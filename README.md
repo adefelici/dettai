@@ -62,11 +62,11 @@ OpenStreetMap.
 
 ### Voice recognition
 
-DettAI tells the voices in a recording apart (“Person 1”, “Person 2”). Recognizing the people you have named is **off by default**: you turn it on in Settings → Transcription and voices → Voices → “Recognize people by their voice”, only after a consent sheet.
+DettAI tells the voices in a recording apart (“Person 1”, “Person 2”). Recognizing the people you have named is **off by default**: you turn it on in Settings → Data and privacy → Voiceprints → “Recognize people by their voice”, only after a consent sheet.
 
 - **What is created**: for each recognized voice a “voiceprint”, a sequence of numbers that describes the voice, not the audio. It is biometric data.
 - **Where it stays**: only on your PC; computing and matching happen on the PC and the developer never receives them.
-- **How long**: as long as the person is among the known voices; in Settings → Transcription and voices → Voices you choose after how long a person not heard is forgotten (7 days by default, 30 days, 3 months, 12 months) and how long the voiceprints of unnamed voices are kept (Right away, 1 day, 7 days by default, 30 days), so you can recognize them and name them in "To identify". A consolidated recording immediately loses all the voiceprints of its voices.
+- **How long**: as long as the person is among the known voices; in Settings → Data and privacy → Voiceprints you choose after how long a person not heard is forgotten (7 days by default, 30 days, 3 months, 12 months) and how long the voiceprints of unnamed voices are kept (Right away, 1 day, 7 days by default, 30 days), so you can recognize them and name them in "To identify". A consolidated recording immediately loses all the voiceprints of its voices.
 - **How to delete**: Voices → “Forget” (recordings included) or “Forget all voices”; turning recognition off deletes them all.
 - **What we do not do**: no other use, no inference of emotions, age or sex, no model training.
 - **Consent**: before naming another person's voice you need their consent (at work, your organization's too). Inform the participants that you are recording.
@@ -77,7 +77,7 @@ DettAI tells the voices in a recording apart (“Person 1”, “Person 2”). R
   its own thread under Announcements.
 - Something is broken: [Issues](https://github.com/adefelici/dettai/issues), with the version (Settings →
   Help and updates) and what you were doing. Please don't attach recordings or transcripts of real meetings.
-- From the app (since 0.8.14): Settings → Help and updates → **Report or suggest**: with **Send** it reaches the DettAI developers
+- From the app (since 0.8.14): Settings → **Report or suggest**: with **Send** it reaches the DettAI developers
   privately, with no account and no name; or it opens the page here on GitHub, already filled in.
 
 ## Disclaimer
