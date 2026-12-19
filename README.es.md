@@ -63,11 +63,11 @@ nunca su contenido.
 
 ### Reconocimiento de voces
 
-DettAI separa las voces de una grabación («Persona 1», «Persona 2»). El reconocimiento de las personas a las que pones nombre está **desactivado de entrada**: se activa en Ajustes → Transcripción y voces → Voces → «Reconocer a las personas por la voz», solo tras una hoja de consentimiento.
+DettAI separa las voces de una grabación («Persona 1», «Persona 2»). El reconocimiento de las personas a las que pones nombre está **desactivado de entrada**: se activa en Ajustes → Datos y privacidad → Huellas de voz → «Reconocer a las personas por la voz», solo tras una hoja de consentimiento.
 
 - **Qué se crea**: para cada voz reconocida una «huella de voz», una secuencia de números que describe la voz, no el audio. Son datos biométricos.
 - **Dónde se quedan**: solo en tu PC; el cálculo y la comparación se hacen en el PC y el desarrollador nunca las recibe.
-- **Por cuánto tiempo**: mientras la persona esté entre las voces conocidas; en Ajustes → Transcripción y voces → Voces eliges tras cuánto tiempo se olvida a una persona no oída (7 días de entrada, 30 días, 3 meses, 12 meses) y cuánto se conservan las huellas de las voces sin nombre (Enseguida, 1 día, 7 días de entrada, 30 días), para poder reconocerlas y ponerles nombre en «Por identificar». Una grabación consolidada pierde enseguida todas las huellas de sus voces.
+- **Por cuánto tiempo**: mientras la persona esté entre las voces conocidas; en Ajustes → Datos y privacidad → Huellas de voz eliges tras cuánto tiempo se olvida a una persona no oída (7 días de entrada, 30 días, 3 meses, 12 meses) y cuánto se conservan las huellas de las voces sin nombre (Enseguida, 1 día, 7 días de entrada, 30 días), para poder reconocerlas y ponerles nombre en «Por identificar». Una grabación consolidada pierde enseguida todas las huellas de sus voces.
 - **Cómo borrarlas**: Voces → «Olvidar» (también de las grabaciones) u «Olvidar todas las voces»; desactivar el reconocimiento las borra todas.
 - **Lo que no hacemos**: ningún otro uso, ninguna deducción de emociones, edad o sexo, ningún entrenamiento de modelos.
 - **Consentimiento**: antes de poner nombre a la voz de otra persona hace falta su consentimiento (en el trabajo, también el de la organización). Informa a los participantes de que estás grabando.
@@ -78,7 +78,7 @@ DettAI separa las voces de una grabación («Persona 1», «Persona 2»). El rec
   su propio hilo en Announcements.
 - Algo no funciona: [Issues](https://github.com/adefelici/dettai/issues), con la versión (Ajustes → Ayuda y actualizaciones)
   y lo que estabas haciendo. Por favor, no adjuntes grabaciones ni transcripciones de reuniones reales.
-- Desde la aplicación (desde la 0.8.14): Ajustes → Ayuda y actualizaciones → **Informar o sugerir**: con **Enviar** llega en privado a quienes
+- Desde la aplicación (desde la 0.8.14): Ajustes → **Informar o sugerir**: con **Enviar** llega en privado a quienes
   desarrollan DettAI, sin cuenta y sin nombre; o se abre aquí en GitHub, ya rellenada.
 
 ## Avisos
