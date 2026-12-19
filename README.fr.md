@@ -72,7 +72,7 @@ DettAI sépare les voix d'un enregistrement (« Personne 1 », « Personne 2 »)
 
 - **Ce qui est créé** : pour chaque voix reconnue, une « empreinte vocale », une suite de nombres qui décrit la voix, pas l'audio. Ce sont des données biométriques.
 - **Où elles restent** : uniquement sur votre PC ; le calcul et la comparaison se font sur le PC et le développeur ne les reçoit jamais.
-- **Combien de temps** : tant que la personne fait partie des voix connues ; une personne non reconnue depuis 12 mois est oubliée automatiquement. Les voix sans nom ne conservent pas leur empreinte.
+- **Combien de temps** : tant que la personne fait partie des voix connues ; dans Paramètres → Transcription et voix → Voix, vous choisissez après combien de temps une personne non entendue est oubliée (7 jours par défaut, 30 jours, 3 mois, 12 mois) et combien de temps les empreintes des voix sans nom sont gardées (Tout de suite, 1 jour, 7 jours par défaut, 30 jours), pour pouvoir les reconnaître et leur donner un nom dans « À identifier ». Un enregistrement consolidé perd tout de suite toutes les empreintes de ses voix.
 - **Comment les supprimer** : Voix → « Oublier » (y compris dans les enregistrements) ou « Oublier toutes les voix » ; désactiver la reconnaissance les supprime toutes.
 - **Ce que nous ne faisons pas** : aucun autre usage, aucune déduction d'émotions, d'âge ou de sexe, aucun entraînement de modèles.
 - **Consentement** : avant de donner un nom à la voix d'une autre personne, il faut son consentement (au travail, aussi celui de l'organisation). Informez les participants que vous enregistrez.
