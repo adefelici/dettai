@@ -68,7 +68,7 @@ contenu) passent par OpenStreetMap.
 
 ### Reconnaissance des voix
 
-DettAI sépare les voix d'un enregistrement (« Personne 1 », « Personne 2 »). La reconnaissance des personnes auxquelles vous donnez un nom est **désactivée par défaut** : on l'active dans Paramètres → Transcription → « Reconnaître les personnes à leur voix », seulement après une feuille de consentement.
+DettAI sépare les voix d'un enregistrement (« Personne 1 », « Personne 2 »). La reconnaissance des personnes auxquelles vous donnez un nom est **désactivée par défaut** : on l'active dans Paramètres → Transcription et voix → Voix → « Reconnaître les personnes à leur voix », seulement après une feuille de consentement.
 
 - **Ce qui est créé** : pour chaque voix reconnue, une « empreinte vocale », une suite de nombres qui décrit la voix, pas l'audio. Ce sont des données biométriques.
 - **Où elles restent** : uniquement sur votre PC ; le calcul et la comparaison se font sur le PC et le développeur ne les reçoit jamais.
@@ -82,9 +82,9 @@ DettAI sépare les voix d'un enregistrement (« Personne 1 », « Personne 2 »)
 - Idées, questions et commentaires : [Discussions](https://github.com/adefelici/dettai/discussions). Chaque version a
   son propre fil dans Announcements.
 - Quelque chose ne fonctionne pas : [Issues](https://github.com/adefelici/dettai/issues), en indiquant la version
-  (Paramètres → Mises à jour) et ce que vous faisiez. Merci de ne pas joindre d'enregistrements ni de transcriptions
+  (Paramètres → Aide et mises à jour) et ce que vous faisiez. Merci de ne pas joindre d'enregistrements ni de transcriptions
   de vraies réunions.
-- Depuis l'application (à partir de la 0.8.14) : menu → **Signaler ou suggérer** : avec **Envoyer**, elle arrive en
+- Depuis l'application (à partir de la 0.8.14) : Paramètres → Aide et mises à jour → **Signaler ou suggérer** : avec **Envoyer**, elle arrive en
   privé à l'équipe de DettAI, sans compte et sans nom ; ou bien la page s'ouvre ici sur GitHub, déjà remplie.
 
 ## Avertissements
@@ -94,8 +94,8 @@ traitement ni sous-traitant de ces données. La personne qui enregistre doit inf
 leur consentement lorsque la loi l'exige (les empreintes vocales, créées seulement si vous activez la reconnaissance des personnes, sont des données biométriques) et respecter le RGPD et
 les lois sur l'enregistrement des conversations. Transcriptions et résumés sont générés par l'IA et peuvent contenir des
 erreurs. Le logiciel est fourni gratuitement « en l'état », sans garantie ; dans les limites de la loi, le développeur
-n'est pas responsable des dommages ni des pertes de données. Le texte complet se trouve dans l'application, sous À propos
-→ Avertissements et conditions d'utilisation.
+n'est pas responsable des dommages ni des pertes de données. Le texte complet se trouve dans l'application, sous Paramètres
+→ Données et confidentialité → Avertissements et conditions d'utilisation.
 
 ## Crédits
 
