@@ -60,11 +60,11 @@ registrazioni, mai il loro contenuto.
 
 ### Riconoscimento delle voci
 
-DettAI separa le voci di una registrazione («Persona 1», «Persona 2»). Il riconoscimento delle persone a cui dai un nome è **spento di partenza**: si accende da Impostazioni → Trascrizione e voci → Voci → «Riconosci le persone dalla voce», solo dopo un foglio di consenso.
+DettAI separa le voci di una registrazione («Persona 1», «Persona 2»). Il riconoscimento delle persone a cui dai un nome è **spento di partenza**: si accende da Impostazioni → Dati e privacy → Impronte vocali → «Riconosci le persone dalla voce», solo dopo un foglio di consenso.
 
 - **Cosa si crea**: per ogni voce riconosciuta un'«impronta vocale», una sequenza di numeri che descrive la voce, non l'audio. Sono dati biometrici.
 - **Dove restano**: solo sul tuo PC; calcolo e confronto avvengono sul PC e lo sviluppatore non le riceve mai.
-- **Per quanto**: finché la persona è tra le voci note; in Impostazioni → Trascrizione e voci → Voci scegli dopo quanto si dimentica una persona non sentita (7 giorni di partenza, 30 giorni, 3 mesi, 12 mesi) e per quanto restano le impronte delle voci senza nome (Subito, 1 giorno, 7 giorni di partenza, 30 giorni), così puoi riconoscerle e dare loro un nome in «Da riconoscere». Una registrazione consolidata perde subito tutte le impronte delle sue voci.
+- **Per quanto**: finché la persona è tra le voci note; in Impostazioni → Dati e privacy → Impronte vocali scegli dopo quanto si dimentica una persona non sentita (7 giorni di partenza, 30 giorni, 3 mesi, 12 mesi) e per quanto restano le impronte delle voci senza nome (Subito, 1 giorno, 7 giorni di partenza, 30 giorni), così puoi riconoscerle e dare loro un nome in «Da riconoscere». Una registrazione consolidata perde subito tutte le impronte delle sue voci.
 - **Come cancellarle**: Voci → «Dimentica» (anche dalle registrazioni) o «Dimentica tutte le voci»; spegnere il riconoscimento le cancella tutte.
 - **Cosa non facciamo**: nessun altro uso, nessuna deduzione di emozioni, età o sesso, nessun addestramento di modelli.
 - **Consenso**: prima di dare il nome alla voce di un'altra persona serve il suo consenso (al lavoro anche quello dell'organizzazione). Informa i partecipanti che registri.
@@ -75,7 +75,7 @@ DettAI separa le voci di una registrazione («Persona 1», «Persona 2»). Il ri
   discussione negli Annunci.
 - Qualcosa non funziona: [Issue](https://github.com/adefelici/dettai/issues), con la versione (Impostazioni →
   Aiuto e aggiornamenti) e cosa stavi facendo. Non allegare registrazioni o trascrizioni di riunioni vere.
-- Dall'app (dalla 0.8.14): Impostazioni → Aiuto e aggiornamenti → **Segnala o suggerisci**: con **Invia** arriva in privato a chi sviluppa DettAI,
+- Dall'app (dalla 0.8.14): Impostazioni → **Segnala o suggerisci**: con **Invia** arriva in privato a chi sviluppa DettAI,
   senza account e senza nome; oppure si apre qui su GitHub già compilata.
 
 ## Avvertenze
