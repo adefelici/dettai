@@ -66,7 +66,7 @@ DettAI tells the voices in a recording apart (“Person 1”, “Person 2”). R
 
 - **What is created**: for each recognized voice a “voiceprint”, a sequence of numbers that describes the voice, not the audio. It is biometric data.
 - **Where it stays**: only on your PC; computing and matching happen on the PC and the developer never receives them.
-- **How long**: as long as the person is among the known voices; a person not recognized for 12 months is forgotten automatically. Unnamed voices do not keep their voiceprint.
+- **How long**: as long as the person is among the known voices; in Settings → Transcription and voices → Voices you choose after how long a person not heard is forgotten (7 days by default, 30 days, 3 months, 12 months) and how long the voiceprints of unnamed voices are kept (Right away, 1 day, 7 days by default, 30 days), so you can recognize them and name them in "To identify". A consolidated recording immediately loses all the voiceprints of its voices.
 - **How to delete**: Voices → “Forget” (recordings included) or “Forget all voices”; turning recognition off deletes them all.
 - **What we do not do**: no other use, no inference of emotions, age or sex, no model training.
 - **Consent**: before naming another person's voice you need their consent (at work, your organization's too). Inform the participants that you are recording.
