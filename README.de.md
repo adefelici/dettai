@@ -39,22 +39,32 @@ Windows geschützt“ anzeigen. Klicke auf **Weitere Informationen** und dann au
 
 ## Was DettAI kann
 
-- Nimmt das Mikrofon, den PC-Ton oder Anrufe auf, mit dir und den anderen auf getrennten Kanälen. Die Aufnahme kann
-  von selbst starten, wenn ein Anruf in Teams, Zoom, Webex und anderen beginnt.
-- Transkribiert, während gesprochen wird, erkennt Stimmen und erstellt Titel, Zusammenfassung, Kernpunkte und
-  Aufgaben mit einem KI-Modell, das auf dem Computer läuft.
-- Die Aufnahme hat Vorrang: Verfeinerung, Video, Zusammenfassungen und die anderen Aufgaben nach dem Anruf laufen
-  nacheinander, mit niedriger Priorität und CPU-Grenze, und halten sofort an, wenn ein neuer Anruf beginnt.
-- Während der Aufnahme zeigt ein verschiebbares Overlay die letzten Sätze, mit Schaltflächen, um an genau dieser
-  Stelle eine **Notiz** hinzuzufügen oder ein **Bildschirmfoto** zu machen. Beides ist beim Teilen deines Bildschirms
-  nicht sichtbar.
-- Ordnet Aufnahmen in Ordnern und Unterordnern; Notizen und Bildschirmfotos sind auf der Player-Leiste markiert und
-  neben der Transkription aufgelistet.
-- Auf Wunsch nimmt sie auch das Video der Besprechung oder eines gewählten Fensters auf (wenige Bilder pro Sekunde, MP4
-  mit Ton, in der App zusammen mit dem Transkript anzusehen), merkt sich den Ort der Aufnahmen, speichert geteilte
-  Folien von selbst und beschreibt Bildschirmfotos mit KI. Exportiert das Protokoll nach Word, filtert nach Tag und
-  Person.
-- Übersetzt, durchsucht das Archiv, beantwortet Fragen zu deinen Aufnahmen und lässt dich das Audio zuschneiden.
+- **Nimmt auf**: Mikrofon, PC-Ton oder Anrufe, mit dir und den anderen auf getrennten Kanälen. Die Aufnahme kann
+  von selbst starten, wenn ein Anruf in Teams, Zoom, Webex und anderen beginnt. Die Aufnahme hat immer Vorrang: Die
+  anderen Aufgaben laufen nacheinander, mit niedriger Priorität, und halten sofort an, wenn ein Anruf beginnt.
+- **Transkribiert**, während gesprochen wird, trennt die Stimmen und erkennt, wenn du es einschaltest, die
+  Personen. Ein Vokabular schreibt Namen und Kürzel so, wie du sie willst.
+- **Fasst zusammen** mit einem KI-Modell, das auf dem Computer läuft: Titel, Zusammenfassung, Kernpunkte,
+  Entscheidungen und Aufgaben mit der Person, die sie erledigen muss. Die KI lässt sich ausschalten; auf der Seite
+  der Modelle steht das für deinen PC empfohlene.
+- **Heute und Woche**: die Aufnahmen des Tages und die offenen Aufgaben, die du als erledigt abhaken kannst, dazu
+  die Zusammenfassung der Woche. Kalender, Ortskarte, Ordner und Filter nach Tag und Person.
+- **DettAI fragen**: Fragen zu einer Aufnahme oder zum ganzen Archiv und Befehle in normalen Worten (öffnen,
+  exportieren, ansehen, einstellen ...).
+- **Während der Aufnahme** zeigt ein Overlay die letzten Sätze, mit Schaltflächen, um an genau dieser Stelle eine
+  **Notiz** hinzuzufügen oder ein **Bildschirmfoto** zu machen. Es ist nicht sichtbar, wenn du deinen Bildschirm
+  teilst.
+- **Video und Folien**, wenn du möchtest: das Video der Besprechung (fest auf dem Anruffenster oder auf der Quelle,
+  die du wählst), die geteilten Folien, von selbst gespeichert und von der KI beschrieben.
+- **Im Vollbild ansehen**: das Video, die Folien in einem kleinen verschiebbaren Fenster, die Untertitel mit dem
+  Namen der sprechenden Person, Notizen, Aufgaben und Entscheidungen an ihrem Zeitpunkt, die Zusammenfassung an der
+  Seite.
+- **Exportiert** nach Markdown, Text, VTT-Untertitel und Word-Protokoll sowie **im DettAI-Format**, um eine
+  vollständige Aufnahme ohne Stimmabdrücke an eine Kollegin oder einen Kollegen weiterzugeben. **Importiert**
+  Teams-Aufnahmen (MP4 mit dem VTT-Transkript) und DettAI-Dateien.
+- Optionaler **Schimpfwortfilter**: *** im Text und in den Exporten, ein Piepton beim Anhören.
+- Übersetzt, durchsucht das Archiv, schneidet und verbessert den Ton. Auf Italienisch, Englisch, Französisch,
+  Deutsch und Spanisch.
 
 ## Datenschutz
 
