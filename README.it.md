@@ -35,20 +35,28 @@ Fai clic su **Ulteriori informazioni**, poi su **Esegui comunque**.
 
 ## Cosa fa
 
-- Registra il microfono, l'audio del PC o le call, con te e gli altri su canali separati. Può partire da sola
-  quando inizia una call su Teams, Zoom, Webex e altri.
-- Trascrive mentre si parla, riconosce le voci e prepara titolo, riassunto, punti chiave e azioni con un modello AI
-  che gira sul computer.
-- Mette la registrazione prima di tutto: rifinitura, video, riassunti e le altre attività dopo la call girano una
-  alla volta, a bassa priorità e con un tetto alla CPU, e si fermano all'istante quando parte una nuova call.
-- Durante una registrazione una sovrimpressione mostra le ultime frasi, con i pulsanti per aggiungere una **nota** o
-  fare una **schermata** in quel punto preciso. Nessuna delle due si vede quando condividi lo schermo.
-- Organizza le registrazioni in cartelle e sottocartelle; note e schermate sono segnate sulla barra del lettore ed
-  elencate accanto alla trascrizione.
-- Se vuoi registra anche il video della riunione o della finestra che scegli (pochi fotogrammi al secondo, MP4 con
-  l'audio, da rivedere nell'app insieme alla trascrizione), segna il luogo delle registrazioni, salva da sola le
-  slide condivise e descrive le schermate con l'AI. Esporta il verbale in Word, filtra per tag e per persona.
-- Traduce, cerca nell'archivio, risponde alle domande sulle registrazioni e permette di tagliare l'audio.
+- **Registra** il microfono, l'audio del PC o le call, con te e gli altri su canali separati. Può partire da sola
+  quando inizia una call su Teams, Zoom, Webex e altri. La registrazione ha sempre la precedenza: le altre attività
+  girano una alla volta, a bassa priorità, e si fermano all'istante quando parte una call.
+- **Trascrive** mentre si parla, separa le voci e, se lo accendi, riconosce le persone. Un vocabolario scrive nomi e
+  sigle come vuoi tu.
+- **Riassume** con un modello AI che gira sul computer: titolo, riassunto, punti chiave, decisioni e azioni con chi
+  le deve fare. L'AI si può spegnere; nella pagina dei modelli c'è quello consigliato per il tuo PC.
+- **Oggi e Settimana**: le registrazioni del giorno e le azioni aperte da segnare come fatte, la sintesi della
+  settimana. Calendario, mappa dei luoghi, cartelle e filtri per tag e persone.
+- **Chiedi a DettAI**: domande su una registrazione o su tutto l'archivio, e comandi a parole (apri, esporta,
+  rivedi, imposta…).
+- **Durante la registrazione** una sovrimpressione mostra le ultime frasi, con i pulsanti per aggiungere una **nota**
+  o fare una **schermata** in quel punto preciso. Non si vede quando condividi lo schermo.
+- **Video e slide**, se vuoi: il video della riunione (fisso sulla finestra della call, o sulla sorgente che scegli),
+  le slide condivise salvate da sole e descritte dall'AI.
+- **Rivedi a schermo intero**: il video, le slide in una finestrella spostabile, i sottotitoli con chi parla, note,
+  azioni e decisioni al loro momento, il riassunto a lato.
+- **Esporta** in Markdown, testo, sottotitoli VTT e verbale Word, e **in formato DettAI** per passare una
+  registrazione completa a un collega, senza impronte vocali. **Importa** le registrazioni di Teams (MP4 con la
+  trascrizione VTT) e i file DettAI.
+- **Filtro parolacce** facoltativo: *** nel testo e nelle esportazioni, un bip all'ascolto.
+- Traduce, cerca nell'archivio, taglia e migliora l'audio. In italiano, inglese, francese, tedesco e spagnolo.
 
 ## Privacy
 
