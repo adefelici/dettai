@@ -63,7 +63,7 @@ nunca su contenido.
 
 ### Reconocimiento de voces
 
-DettAI separa las voces de una grabación («Persona 1», «Persona 2»). El reconocimiento de las personas a las que pones nombre está **desactivado de entrada**: se activa en Ajustes → Transcripción → «Reconocer a las personas por la voz», solo tras una hoja de consentimiento.
+DettAI separa las voces de una grabación («Persona 1», «Persona 2»). El reconocimiento de las personas a las que pones nombre está **desactivado de entrada**: se activa en Ajustes → Transcripción y voces → Voces → «Reconocer a las personas por la voz», solo tras una hoja de consentimiento.
 
 - **Qué se crea**: para cada voz reconocida una «huella de voz», una secuencia de números que describe la voz, no el audio. Son datos biométricos.
 - **Dónde se quedan**: solo en tu PC; el cálculo y la comparación se hacen en el PC y el desarrollador nunca las recibe.
@@ -76,9 +76,9 @@ DettAI separa las voces de una grabación («Persona 1», «Persona 2»). El rec
 
 - Ideas, preguntas y comentarios: [Discussions](https://github.com/adefelici/dettai/discussions). Cada versión tiene
   su propio hilo en Announcements.
-- Algo no funciona: [Issues](https://github.com/adefelici/dettai/issues), con la versión (Ajustes → Actualizaciones)
+- Algo no funciona: [Issues](https://github.com/adefelici/dettai/issues), con la versión (Ajustes → Ayuda y actualizaciones)
   y lo que estabas haciendo. Por favor, no adjuntes grabaciones ni transcripciones de reuniones reales.
-- Desde la aplicación (desde la 0.8.14): menú → **Informar o sugerir**: con **Enviar** llega en privado a quienes
+- Desde la aplicación (desde la 0.8.14): Ajustes → Ayuda y actualizaciones → **Informar o sugerir**: con **Enviar** llega en privado a quienes
   desarrollan DettAI, sin cuenta y sin nombre; o se abre aquí en GitHub, ya rellenada.
 
 ## Avisos
@@ -88,7 +88,7 @@ tratamiento de esos datos. Quien graba debe informar a las personas implicadas, 
 lo exija (las huellas de voz, que solo se crean si activas el reconocimiento de personas, son datos biométricos) y cumplir el RGPD y las leyes sobre la grabación de conversaciones.
 Las transcripciones y los resúmenes los genera la IA y pueden contener errores. El software se ofrece gratis «tal cual»,
 sin garantía; en la medida permitida por la ley, el desarrollador no responde de daños ni de pérdidas de datos. El texto
-completo está en la aplicación, en Acerca de → Avisos y condiciones de uso.
+completo está en la aplicación, en Ajustes → Datos y privacidad → Avisos y condiciones de uso.
 
 ## Créditos
 
