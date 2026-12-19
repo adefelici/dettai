@@ -70,7 +70,7 @@ DettAI trennt die Stimmen einer Aufnahme („Person 1“, „Person 2“). Das E
 
 - **Was entsteht**: für jede erkannte Stimme ein „Stimmabdruck“, eine Zahlenfolge, die die Stimme beschreibt, nicht das Audio. Das sind biometrische Daten.
 - **Wo sie bleiben**: nur auf deinem PC; Berechnung und Abgleich laufen auf dem PC, und der Entwickler erhält sie nie.
-- **Wie lange**: solange die Person zu den bekannten Stimmen gehört; eine Person, die 12 Monate lang nicht erkannt wurde, wird von selbst vergessen. Namenlose Stimmen behalten ihren Stimmabdruck nicht.
+- **Wie lange**: solange die Person zu den bekannten Stimmen gehört; unter Einstellungen → Transkription und Stimmen → Stimmen wählst du, nach welcher Zeit eine nicht gehörte Person vergessen wird (standardmäßig 7 Tage, 30 Tage, 3 Monate, 12 Monate) und wie lange die Stimmabdrücke von Stimmen ohne Namen bleiben (Sofort, 1 Tag, standardmäßig 7 Tage, 30 Tage), damit du sie unter „Zu erkennen“ erkennen und benennen kannst. Eine konsolidierte Aufnahme verliert sofort alle Stimmabdrücke ihrer Stimmen.
 - **Wie du sie löschst**: Stimmen → „Vergessen“ (auch aus den Aufnahmen) oder „Alle Stimmen vergessen“; das Ausschalten der Erkennung löscht alle.
 - **Was wir nicht tun**: keine andere Nutzung, kein Schluss auf Gefühle, Alter oder Geschlecht, kein Training von Modellen.
 - **Einwilligung**: Bevor du der Stimme einer anderen Person einen Namen gibst, brauchst du ihre Einwilligung (bei der Arbeit auch die der Organisation). Informiere die Teilnehmenden, dass du aufnimmst.
