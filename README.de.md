@@ -66,11 +66,11 @@ Inhalt) an OpenStreetMap.
 
 ### Stimmerkennung
 
-DettAI trennt die Stimmen einer Aufnahme („Person 1“, „Person 2“). Das Erkennen der Personen, denen du einen Namen gibst, ist **standardmäßig aus**: Du schaltest es unter Einstellungen → Transkription und Stimmen → Stimmen → „Personen an der Stimme erkennen“ ein, erst nach einem Einwilligungsblatt.
+DettAI trennt die Stimmen einer Aufnahme („Person 1“, „Person 2“). Das Erkennen der Personen, denen du einen Namen gibst, ist **standardmäßig aus**: Du schaltest es unter Einstellungen → Daten und Datenschutz → Stimmabdrücke → „Personen an der Stimme erkennen“ ein, erst nach einem Einwilligungsblatt.
 
 - **Was entsteht**: für jede erkannte Stimme ein „Stimmabdruck“, eine Zahlenfolge, die die Stimme beschreibt, nicht das Audio. Das sind biometrische Daten.
 - **Wo sie bleiben**: nur auf deinem PC; Berechnung und Abgleich laufen auf dem PC, und der Entwickler erhält sie nie.
-- **Wie lange**: solange die Person zu den bekannten Stimmen gehört; unter Einstellungen → Transkription und Stimmen → Stimmen wählst du, nach welcher Zeit eine nicht gehörte Person vergessen wird (standardmäßig 7 Tage, 30 Tage, 3 Monate, 12 Monate) und wie lange die Stimmabdrücke von Stimmen ohne Namen bleiben (Sofort, 1 Tag, standardmäßig 7 Tage, 30 Tage), damit du sie unter „Zu erkennen“ erkennen und benennen kannst. Eine konsolidierte Aufnahme verliert sofort alle Stimmabdrücke ihrer Stimmen.
+- **Wie lange**: solange die Person zu den bekannten Stimmen gehört; unter Einstellungen → Daten und Datenschutz → Stimmabdrücke wählst du, nach welcher Zeit eine nicht gehörte Person vergessen wird (standardmäßig 7 Tage, 30 Tage, 3 Monate, 12 Monate) und wie lange die Stimmabdrücke von Stimmen ohne Namen bleiben (Sofort, 1 Tag, standardmäßig 7 Tage, 30 Tage), damit du sie unter „Zu erkennen“ erkennen und benennen kannst. Eine konsolidierte Aufnahme verliert sofort alle Stimmabdrücke ihrer Stimmen.
 - **Wie du sie löschst**: Stimmen → „Vergessen“ (auch aus den Aufnahmen) oder „Alle Stimmen vergessen“; das Ausschalten der Erkennung löscht alle.
 - **Was wir nicht tun**: keine andere Nutzung, kein Schluss auf Gefühle, Alter oder Geschlecht, kein Training von Modellen.
 - **Einwilligung**: Bevor du der Stimme einer anderen Person einen Namen gibst, brauchst du ihre Einwilligung (bei der Arbeit auch die der Organisation). Informiere die Teilnehmenden, dass du aufnimmst.
@@ -81,7 +81,7 @@ DettAI trennt die Stimmen einer Aufnahme („Person 1“, „Person 2“). Das E
   Announcements ihren eigenen Thread.
 - Etwas funktioniert nicht: [Issues](https://github.com/adefelici/dettai/issues), mit der Version (Einstellungen →
   Hilfe und Updates) und dem, was du gerade getan hast. Bitte hänge keine Aufnahmen oder Transkripte echter Besprechungen an.
-- Aus der App (ab 0.8.14): Einstellungen → Hilfe und Updates → **Melden oder vorschlagen**: mit **Senden** kommt sie privat bei den
+- Aus der App (ab 0.8.14): Einstellungen → **Melden oder vorschlagen**: mit **Senden** kommt sie privat bei den
   DettAI-Entwicklern an, ohne Konto und ohne Namen; oder die bereits ausgefüllte Seite öffnet sich hier auf GitHub.
 
 ## Hinweise
