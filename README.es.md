@@ -4,8 +4,8 @@
 
 🇬🇧 [English](README.md) · 🇮🇹 [Italiano](README.it.md) · 🇫🇷 [Français](README.fr.md) · 🇩🇪 [Deutsch](README.de.md) · 🇪🇸 Español
 
-Graba, transcribe y resume reuniones y llamadas **en tu PC con Windows**. El audio, los textos y las huellas de voz no
-salen nunca del ordenador.
+Graba, transcribe y resume reuniones y llamadas **en tu PC con Windows**. El audio y las huellas de voz no salen
+nunca del ordenador; los textos, solo si conectas un asistente de IA.
 
 > La aplicación está disponible en **inglés, italiano, francés, alemán y español** (Ajustes → Apariencia → Idioma de
 > la aplicación). La transcripción, la traducción y los resúmenes también manejan varios idiomas.
@@ -37,21 +37,31 @@ PC». Haz clic en **Más información** y después en **Ejecutar de todas formas
 
 ## Qué hace
 
-- **Graba** el micrófono, el audio del PC o las llamadas, contigo y los demás en canales separados. Puede empezar
-  sola cuando comienza una llamada en Teams, Zoom, Webex y otras. La grabación siempre tiene prioridad: las demás
-  tareas van una a una, con baja prioridad, y se detienen al instante cuando empieza una llamada.
+- **Graba** el micrófono, el audio del PC (incluso varias salidas a la vez, como auriculares y altavoces) o las
+  llamadas, contigo y los demás en canales separados. Eliges las fuentes antes de grabar; durante la grabación el
+  micrófono y el audio del PC se silencian y el vídeo se apaga y se vuelve a encender. Puede empezar sola cuando
+  comienza una llamada en Teams, Zoom, Webex y otras. La grabación siempre tiene prioridad: las demás tareas van una
+  a una, con baja prioridad, y se detienen al instante cuando empieza una llamada.
 - **Transcribe** mientras se habla, separa las voces y, si lo activas, reconoce a las personas. Un vocabulario
   escribe nombres y siglas como tú quieras.
 - **Resume** con un modelo de IA que funciona en el ordenador: título, resumen, puntos clave, decisiones y tareas
-  con quién debe hacerlas. La IA se puede apagar; en la página de modelos aparece el recomendado para tu PC.
-- **Hoy y Semana**: las grabaciones del día y las tareas abiertas para marcar como hechas, más la síntesis de la
-  semana. Calendario, mapa de lugares, carpetas y filtros por etiqueta y persona.
-- **Preguntar a DettAI**: preguntas sobre una grabación o sobre todo el archivo, y órdenes con palabras normales
-  (abrir, exportar, revisar, ajustar...).
+  con quién debe hacerlas. Los números de las decisiones se comprueban en la transcripción; las deducidas sin un
+  «hemos decidido» quedan por confirmar con un clic. La IA se puede apagar; en la página de modelos aparece el
+  recomendado para tu PC.
+- **Hoy y Semana**: las grabaciones del día y tus tareas abiertas para marcar como hechas (las de los demás quedan
+  en los resúmenes, para leer), más la síntesis de la semana. Calendario, mapa de lugares, carpetas y filtros por
+  etiqueta y persona.
+- **Preguntar a DettAI**: preguntas sobre una grabación o sobre todo el archivo, con tablas y gráficos cuando los
+  pides, y órdenes con palabras normales (abrir, exportar, revisar, ajustar...).
+- **Asistentes de IA** (opcional, desactivado de entrada): un conector permite a Claude, ChatGPT y otros
+  asistentes compatibles con MCP leer el texto de las grabaciones (nunca el audio ni las huellas de voz), revisar
+  los resúmenes y proponer correcciones, que aceptas o descartas en DettAI. Cada lectura queda registrada.
 - **Durante la grabación**, una superposición muestra las últimas frases, con botones para añadir una **nota** o
-  hacer una **captura de pantalla** en ese instante exacto. No se ve cuando compartes la pantalla.
+  hacer una **captura de pantalla** en ese instante exacto y los de las fuentes (micrófono, audio del PC, vídeo,
+  diapositivas), con los mismos colores que la app. No se ve cuando compartes la pantalla.
 - **Vídeo y diapositivas**, si quieres: el vídeo de la reunión (fijo en la ventana de la llamada, o en la fuente
-  que elijas), las diapositivas compartidas guardadas solas y descritas por la IA.
+  que elijas), las diapositivas compartidas guardadas solas, con su texto leído por el OCR de Windows (también se
+  puede buscar) y una descripción de la IA a petición.
 - **Revisar a pantalla completa**: el vídeo, las diapositivas en una ventanita movible, los subtítulos con quien
   habla, notas, tareas y decisiones en su momento, el resumen al lado.
 - **Exporta** a Markdown, texto, subtítulos VTT y acta de Word, y **en formato DettAI** para pasar una grabación
@@ -68,6 +78,10 @@ saber cuál es la última versión.
 
 Solo si activas el mapa (opcional), van a OpenStreetMap las teselas del mapa y las coordenadas de las grabaciones,
 nunca su contenido.
+
+Solo si activas el conector para asistentes de IA (opcional), el texto de las grabaciones que lee el asistente va
+al servicio de ese asistente (por ejemplo Anthropic u OpenAI), según sus condiciones. Al apagar el conector se borra
+la copia para los asistentes.
 
 ### Reconocimiento de voces
 
