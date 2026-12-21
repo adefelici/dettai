@@ -4,8 +4,8 @@
 
 🇬🇧 [English](README.md) · 🇮🇹 [Italiano](README.it.md) · 🇫🇷 Français · 🇩🇪 [Deutsch](README.de.md) · 🇪🇸 [Español](README.es.md)
 
-Enregistre, transcrit et résume réunions et appels **sur votre PC Windows**. L'audio, les textes et les empreintes
-vocales ne quittent jamais l'ordinateur.
+Enregistre, transcrit et résume réunions et appels **sur votre PC Windows**. L'audio et les empreintes vocales ne
+quittent jamais l'ordinateur ; les textes, seulement si vous connectez un assistant IA.
 
 > L'application est disponible en **anglais, italien, français, allemand et espagnol** (Paramètres → Apparence →
 > Langue de l'application). La transcription, la traduction et les résumés gèrent aussi plusieurs langues.
@@ -39,24 +39,33 @@ protégé votre ordinateur ». Cliquez sur **Informations complémentaires**, pu
 
 ## Ce que fait DettAI
 
-- **Enregistre** le microphone, l'audio du PC ou les appels, avec vous et les autres sur des canaux séparés. Elle
-  peut démarrer toute seule quand un appel commence sur Teams, Zoom, Webex et d'autres. L'enregistrement a toujours
-  la priorité : les autres tâches passent une à la fois, en basse priorité, et s'arrêtent immédiatement quand un
-  appel démarre.
+- **Enregistre** le microphone, l'audio du PC (même plusieurs sorties à la fois, par exemple casque et
+  haut-parleurs) ou les appels, avec vous et les autres sur des canaux séparés. Vous choisissez les sources avant
+  d'enregistrer ; pendant l'enregistrement, le micro et l'audio du PC se coupent et la vidéo s'arrête et reprend.
+  Elle peut démarrer toute seule quand un appel commence sur Teams, Zoom, Webex et d'autres. L'enregistrement a
+  toujours la priorité : les autres tâches passent une à la fois, en basse priorité, et s'arrêtent immédiatement
+  quand un appel démarre.
 - **Transcrit** pendant que l'on parle, sépare les voix et, si vous l'activez, reconnaît les personnes. Un
   vocabulaire écrit les noms et les sigles comme vous le voulez.
 - **Résume** avec un modèle d'IA qui tourne sur l'ordinateur : titre, résumé, points clés, décisions et actions
-  avec la personne qui doit les faire. L'IA peut être désactivée ; la page des modèles indique celui qui est
-  recommandé pour votre PC.
-- **Aujourd'hui et Semaine** : les enregistrements du jour et les actions ouvertes à cocher une fois faites, plus
-  la synthèse de la semaine. Calendrier, carte des lieux, dossiers et filtres par tag et par personne.
-- **Demander à DettAI** : des questions sur un enregistrement ou sur toute l'archive, et des commandes en langage
-  courant (ouvrir, exporter, revoir, régler...).
+  avec la personne qui doit les faire. Les chiffres des décisions sont vérifiés dans la transcription ; celles
+  déduites sans un «nous avons décidé» restent à confirmer d'un clic. L'IA peut être désactivée ; la page des
+  modèles indique celui qui est recommandé pour votre PC.
+- **Aujourd'hui et Semaine** : les enregistrements du jour et vos actions ouvertes à cocher une fois faites (celles
+  des autres restent dans les résumés, à lire), plus la synthèse de la semaine. Calendrier, carte des lieux,
+  dossiers et filtres par tag et par personne.
+- **Demander à DettAI** : des questions sur un enregistrement ou sur toute l'archive, avec des tableaux et des
+  graphiques sur demande, et des commandes en langage courant (ouvrir, exporter, revoir, régler...).
+- **Assistants IA** (facultatif, désactivé par défaut) : un connecteur permet à Claude, ChatGPT et aux autres
+  assistants compatibles MCP de lire le texte des enregistrements (jamais l'audio ni les empreintes vocales), de
+  vérifier les résumés et de proposer des corrections, que vous acceptez ou rejetez dans DettAI. Chaque lecture est
+  enregistrée.
 - **Pendant l'enregistrement**, une superposition affiche les dernières phrases, avec des boutons pour ajouter une
-  **note** ou prendre une **capture d'écran** à cet instant précis. Elle n'est pas visible quand vous partagez
-  votre écran.
+  **note** ou prendre une **capture d'écran** à cet instant précis et ceux des sources (micro, audio du PC, vidéo,
+  diapositives), aux mêmes couleurs que l'app. Elle n'est pas visible quand vous partagez votre écran.
 - **Vidéo et diapositives**, si vous le souhaitez : la vidéo de la réunion (fixée sur la fenêtre de l'appel, ou sur
-  la source que vous choisissez), les diapositives partagées enregistrées automatiquement et décrites par l'IA.
+  la source que vous choisissez), les diapositives partagées enregistrées automatiquement, avec leur texte lu par
+  l'OCR de Windows (on peut aussi le rechercher) et une description par l'IA sur demande.
 - **Revoir en plein écran** : la vidéo, les diapositives dans une petite fenêtre déplaçable, les sous-titres avec
   qui parle, les notes, les actions et les décisions à leur moment, le résumé sur le côté.
 - **Exporte** en Markdown, texte, sous-titres VTT et compte rendu Word, et **au format DettAI** pour transmettre un
@@ -74,6 +83,10 @@ connaître la dernière version.
 
 Seulement si vous activez la carte (facultative), les tuiles et les coordonnées des enregistrements (jamais leur
 contenu) passent par OpenStreetMap.
+
+Seulement si vous activez le connecteur pour les assistants IA (facultatif), le texte des enregistrements que
+l'assistant lit va au service de cet assistant (par exemple Anthropic ou OpenAI), selon ses conditions. Désactiver
+le connecteur efface la copie destinée aux assistants.
 
 ### Reconnaissance des voix
 
