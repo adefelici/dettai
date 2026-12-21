@@ -4,8 +4,8 @@
 
 🇬🇧 English · 🇮🇹 [Italiano](README.it.md) · 🇫🇷 [Français](README.fr.md) · 🇩🇪 [Deutsch](README.de.md) · 🇪🇸 [Español](README.es.md)
 
-Records, transcribes and summarizes meetings and calls **on your Windows PC**. Audio, text and voiceprints never
-leave the computer.
+Records, transcribes and summarizes meetings and calls **on your Windows PC**. Audio and voiceprints never leave the
+computer; text only if you connect an AI assistant.
 
 > The app is available in **English, Italian, French, German and Spanish** (Settings → Appearance → App language).
 > Transcription, translation and summaries handle several languages too.
@@ -37,21 +37,31 @@ The installer is not digitally signed, so on first run Windows may show "Windows
 
 ## What it does
 
-- **Records** the microphone, the PC audio or calls, with you and the others on separate channels. It can start by
-  itself when a call begins on Teams, Zoom, Webex and others. Recording always comes first: the other tasks run one
-  at a time, at low priority, and stop instantly when a call starts.
+- **Records** the microphone, the PC audio (even several outputs together, such as headset and speakers) or calls,
+  with you and the others on separate channels. You choose the sources before recording; while recording, the
+  microphone and the PC audio can be muted and the video turned off and on again. It can start by itself when a call
+  begins on Teams, Zoom, Webex and others. Recording always comes first: the other tasks run one at a time, at low
+  priority, and stop instantly when a call starts.
 - **Transcribes** while people speak, separates the voices and, if you turn it on, recognizes who is who. A
   vocabulary writes names and acronyms the way you want them.
 - **Summarizes** with an AI model that runs on the computer: title, summary, key points, decisions and action items
-  with who has to do them. The AI can be turned off; the models page shows the one recommended for your PC.
-- **Today and Week**: the day's recordings and the open actions to tick off as done, plus the summary of the week.
-  Calendar, map of places, folders and filters by tag and person.
-- **Ask DettAI**: questions about one recording or the whole archive, and commands in plain words (open, export,
-  review, set...).
+  with who has to do them. The numbers in decisions are checked against the transcript; decisions inferred without
+  an explicit "we decided" are left for you to confirm with one click. The AI can be turned off; the models page
+  shows the one recommended for your PC.
+- **Today and Week**: the day's recordings and your own open action items to tick off as done (other people's stay
+  in the summaries, to read), plus the summary of the week. Calendar, map of places, folders and filters by tag and
+  person.
+- **Ask DettAI**: questions about one recording or the whole archive, with tables and charts when you ask for them,
+  and commands in plain words (open, export, review, set...).
+- **AI assistants** (optional, off by default): a connector lets Claude, ChatGPT and other MCP-compatible
+  assistants read the text of your recordings (never audio or voiceprints), check the summaries and propose
+  corrections, which you accept or reject in DettAI. Every read is logged.
 - **During the recording** an overlay shows the last sentences, with buttons to add a **note** or take a
-  **screenshot** at that exact point. It is not visible when you share your screen.
+  **screenshot** at that exact point and buttons for the sources (microphone, PC audio, video, slides) in the same
+  colors as the app. It is not visible when you share your screen.
 - **Video and slides**, if you want them: the video of the meeting (fixed on the call window, or on the source you
-  choose), the shared slides saved automatically and described by the AI.
+  choose), the shared slides saved automatically, with their text read by Windows OCR (searchable too) and an AI
+  description on request.
 - **Review in full screen**: the video, the slides in a small movable window, the subtitles with who is speaking,
   notes, actions and decisions at their moment, the summary at the side.
 - **Export** to Markdown, text, VTT subtitles and Word minutes, and **in DettAI format** to hand a complete
@@ -67,6 +77,10 @@ first time, and the update check: an anonymous request to GitHub asking for the 
 
 Only if you turn on the map (optional), map tiles and the coordinates of recordings (never their content) go to
 OpenStreetMap.
+
+Only if you turn on the connector for AI assistants (optional), the text of the recordings the assistant reads goes
+to that assistant's service (for example Anthropic or OpenAI), under its terms. Turning the connector off deletes the
+copy kept for assistants.
 
 ### Voice recognition
 
