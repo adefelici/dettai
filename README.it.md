@@ -4,8 +4,8 @@
 
 🇬🇧 [English](README.md) · 🇮🇹 Italiano · 🇫🇷 [Français](README.fr.md) · 🇩🇪 [Deutsch](README.de.md) · 🇪🇸 [Español](README.es.md)
 
-Registra, trascrive e riassume riunioni e call **sul tuo PC Windows**. Audio, testi e impronte vocali non escono
-mai dal computer.
+Registra, trascrive e riassume riunioni e call **sul tuo PC Windows**. Audio e impronte vocali non escono mai dal
+computer; i testi solo se colleghi un assistente AI.
 
 ## Scaricare
 
@@ -35,21 +35,31 @@ Fai clic su **Ulteriori informazioni**, poi su **Esegui comunque**.
 
 ## Cosa fa
 
-- **Registra** il microfono, l'audio del PC o le call, con te e gli altri su canali separati. Può partire da sola
-  quando inizia una call su Teams, Zoom, Webex e altri. La registrazione ha sempre la precedenza: le altre attività
-  girano una alla volta, a bassa priorità, e si fermano all'istante quando parte una call.
+- **Registra** il microfono, l'audio del PC (anche più uscite insieme, per esempio cuffie e casse) o le call, con te
+  e gli altri su canali separati. Prima di registrare scegli le fonti; durante la registrazione microfono e audio del
+  PC si mettono in muto e il video si spegne e si riaccende. Parte anche da sola quando inizia una call su Teams,
+  Zoom, Webex e altri. La registrazione ha sempre la precedenza: gli altri lavori girano uno alla volta, a bassa
+  priorità, e si fermano all'istante quando parte una call.
 - **Trascrive** mentre si parla, separa le voci e, se lo accendi, riconosce le persone. Un vocabolario scrive nomi e
   sigle come vuoi tu.
 - **Riassume** con un modello AI che gira sul computer: titolo, riassunto, punti chiave, decisioni e azioni con chi
-  le deve fare. L'AI si può spegnere; nella pagina dei modelli c'è quello consigliato per il tuo PC.
-- **Oggi e Settimana**: le registrazioni del giorno e le azioni aperte da segnare come fatte, la sintesi della
-  settimana. Calendario, mappa dei luoghi, cartelle e filtri per tag e persone.
-- **Chiedi a DettAI**: domande su una registrazione o su tutto l'archivio, e comandi a parole (apri, esporta,
-  rivedi, imposta…).
+  le deve fare. I numeri delle decisioni sono controllati sulla trascrizione; quelle dedotte senza un «abbiamo
+  deciso» restano da confermare con un clic. L'AI si può spegnere; nella pagina dei modelli c'è quello consigliato
+  per il tuo PC.
+- **Oggi e Settimana**: le registrazioni del giorno e le tue azioni aperte da segnare come fatte (quelle degli
+  altri restano nei riassunti, da leggere), la sintesi della settimana. Calendario, mappa dei luoghi, cartelle e
+  filtri per tag e persone.
+- **Chiedi a DettAI**: domande su una registrazione o su tutto l'archivio, con tabelle e grafici quando li chiedi,
+  e comandi a parole (apri, esporta, rivedi, imposta…).
+- **Assistenti AI** (facoltativo, spento di partenza): un connettore permette a Claude, ChatGPT e altri assistenti
+  compatibili con MCP di leggere i testi delle registrazioni (mai audio né impronte vocali), di controllare i
+  riassunti e di proporre correzioni, che accetti o scarti in DettAI. Ogni lettura resta in un registro.
 - **Durante la registrazione** una sovrimpressione mostra le ultime frasi, con i pulsanti per aggiungere una **nota**
-  o fare una **schermata** in quel punto preciso. Non si vede quando condividi lo schermo.
+  o fare una **schermata** in quel punto preciso e quelli delle fonti (microfono, audio del PC, video, slide), con
+  gli stessi colori della pagina. Non si vede quando condividi lo schermo.
 - **Video e slide**, se vuoi: il video della riunione (fisso sulla finestra della call, o sulla sorgente che scegli),
-  le slide condivise salvate da sole e descritte dall'AI.
+  le slide condivise salvate da sole, con il testo letto dall'OCR di Windows (si cerca anche quello) e una
+  descrizione dell'AI su richiesta.
 - **Rivedi a schermo intero**: il video, le slide in una finestrella spostabile, i sottotitoli con chi parla, note,
   azioni e decisioni al loro momento, il riassunto a lato.
 - **Esporta** in Markdown, testo, sottotitoli VTT e verbale Word, e **in formato DettAI** per passare una
@@ -65,6 +75,10 @@ e il controllo degli aggiornamenti: una richiesta anonima a GitHub per sapere qu
 
 Solo se accendi la mappa (facoltativa), vanno a OpenStreetMap i riquadri della mappa e le coordinate delle
 registrazioni, mai il loro contenuto.
+
+Solo se accendi il connettore per gli assistenti AI (facoltativo), i testi delle registrazioni che l'assistente
+legge vanno al servizio di quell'assistente (per esempio Anthropic o OpenAI), secondo le sue condizioni. Spegnendo
+il connettore la copia per gli assistenti si cancella.
 
 ### Riconoscimento delle voci
 
