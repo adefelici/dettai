@@ -4,8 +4,8 @@
 
 🇬🇧 [English](README.md) · 🇮🇹 [Italiano](README.it.md) · 🇫🇷 [Français](README.fr.md) · 🇩🇪 Deutsch · 🇪🇸 [Español](README.es.md)
 
-Nimmt Besprechungen und Anrufe **auf deinem Windows-PC** auf, transkribiert und fasst sie zusammen. Audio, Texte und
-Stimmabdrücke verlassen den Computer nie.
+Nimmt Besprechungen und Anrufe **auf deinem Windows-PC** auf, transkribiert und fasst sie zusammen. Audio und Stimmabdrücke
+verlassen den Computer nie; Texte nur, wenn du einen KI-Assistenten verbindest.
 
 > Die App gibt es auf **Englisch, Italienisch, Französisch, Deutsch und Spanisch** (Einstellungen → Darstellung →
 > App-Sprache). Transkription, Übersetzung und Zusammenfassungen beherrschen ebenfalls mehrere Sprachen.
@@ -39,23 +39,31 @@ Windows geschützt“ anzeigen. Klicke auf **Weitere Informationen** und dann au
 
 ## Was DettAI kann
 
-- **Nimmt auf**: Mikrofon, PC-Ton oder Anrufe, mit dir und den anderen auf getrennten Kanälen. Die Aufnahme kann
-  von selbst starten, wenn ein Anruf in Teams, Zoom, Webex und anderen beginnt. Die Aufnahme hat immer Vorrang: Die
-  anderen Aufgaben laufen nacheinander, mit niedriger Priorität, und halten sofort an, wenn ein Anruf beginnt.
+- **Nimmt auf**: Mikrofon, PC-Ton (auch mehrere Ausgänge zusammen, etwa Headset und Lautsprecher) oder Anrufe, mit
+  dir und den anderen auf getrennten Kanälen. Die Quellen wählst du vor der Aufnahme; währenddessen lassen sich
+  Mikrofon und PC-Ton stummschalten und das Video aus- und wieder einschalten. Die Aufnahme kann von selbst
+  starten, wenn ein Anruf in Teams, Zoom, Webex und anderen beginnt. Die Aufnahme hat immer Vorrang: Die anderen
+  Aufgaben laufen nacheinander, mit niedriger Priorität, und halten sofort an, wenn ein Anruf beginnt.
 - **Transkribiert**, während gesprochen wird, trennt die Stimmen und erkennt, wenn du es einschaltest, die
   Personen. Ein Vokabular schreibt Namen und Kürzel so, wie du sie willst.
 - **Fasst zusammen** mit einem KI-Modell, das auf dem Computer läuft: Titel, Zusammenfassung, Kernpunkte,
-  Entscheidungen und Aufgaben mit der Person, die sie erledigen muss. Die KI lässt sich ausschalten; auf der Seite
-  der Modelle steht das für deinen PC empfohlene.
-- **Heute und Woche**: die Aufnahmen des Tages und die offenen Aufgaben, die du als erledigt abhaken kannst, dazu
-  die Zusammenfassung der Woche. Kalender, Ortskarte, Ordner und Filter nach Tag und Person.
-- **DettAI fragen**: Fragen zu einer Aufnahme oder zum ganzen Archiv und Befehle in normalen Worten (öffnen,
-  exportieren, ansehen, einstellen ...).
+  Entscheidungen und Aufgaben mit der Person, die sie erledigen muss. Die Zahlen der Entscheidungen werden am
+  Transkript geprüft; Entscheidungen ohne ausdrückliches «wir haben entschieden» bestätigst du mit einem Klick. Die
+  KI lässt sich ausschalten; auf der Seite der Modelle steht das für deinen PC empfohlene.
+- **Heute und Woche**: die Aufnahmen des Tages und deine offenen Aufgaben, die du als erledigt abhaken kannst (die
+  der anderen bleiben zum Lesen in den Zusammenfassungen), dazu die Zusammenfassung der Woche. Kalender, Ortskarte,
+  Ordner und Filter nach Tag und Person.
+- **DettAI fragen**: Fragen zu einer Aufnahme oder zum ganzen Archiv, mit Tabellen und Diagrammen auf Wunsch, und
+  Befehle in normalen Worten (öffnen, exportieren, ansehen, einstellen ...).
+- **KI-Assistenten** (optional, standardmäßig aus): Ein Connector lässt Claude, ChatGPT und andere
+  MCP-kompatible Assistenten den Text der Aufnahmen lesen (nie Ton oder Stimmabdrücke), die Zusammenfassungen
+  prüfen und Korrekturen vorschlagen, die du in DettAI annimmst oder ablehnst. Jeder Lesezugriff wird protokolliert.
 - **Während der Aufnahme** zeigt ein Overlay die letzten Sätze, mit Schaltflächen, um an genau dieser Stelle eine
-  **Notiz** hinzuzufügen oder ein **Bildschirmfoto** zu machen. Es ist nicht sichtbar, wenn du deinen Bildschirm
-  teilst.
+  **Notiz** hinzuzufügen oder ein **Bildschirmfoto** zu machen, und denen der Quellen (Mikrofon, PC-Ton, Video,
+  Folien) in denselben Farben wie die App. Es ist nicht sichtbar, wenn du deinen Bildschirm teilst.
 - **Video und Folien**, wenn du möchtest: das Video der Besprechung (fest auf dem Anruffenster oder auf der Quelle,
-  die du wählst), die geteilten Folien, von selbst gespeichert und von der KI beschrieben.
+  die du wählst), die geteilten Folien, von selbst gespeichert, mit ihrem Text aus der Windows-Texterkennung (auch
+  durchsuchbar) und einer KI-Beschreibung auf Wunsch.
 - **Im Vollbild ansehen**: das Video, die Folien in einem kleinen verschiebbaren Fenster, die Untertitel mit dem
   Namen der sprechenden Person, Notizen, Aufgaben und Entscheidungen an ihrem Zeitpunkt, die Zusammenfassung an der
   Seite.
@@ -73,6 +81,10 @@ ersten Mal, und die Update-Prüfung: eine anonyme Anfrage an GitHub nach der neu
 
 Nur wenn du die Karte einschaltest (optional), gehen Kartenkacheln und die Koordinaten der Aufnahmen (nie ihr
 Inhalt) an OpenStreetMap.
+
+Nur wenn du den Connector für KI-Assistenten einschaltest (optional), geht der Text der Aufnahmen, die der
+Assistent liest, an dessen Dienst (zum Beispiel Anthropic oder OpenAI), nach dessen Bedingungen. Schaltest du den
+Connector aus, wird die Kopie für die Assistenten gelöscht.
 
 ### Stimmerkennung
 
