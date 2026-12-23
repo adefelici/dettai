@@ -4,11 +4,12 @@
 
 🇬🇧 [English](README.md) · 🇮🇹 [Italiano](README.it.md) · 🇫🇷 [Français](README.fr.md) · 🇩🇪 Deutsch · 🇪🇸 [Español](README.es.md)
 
-Nimmt Besprechungen und Anrufe **auf deinem Windows-PC** auf, transkribiert und fasst sie zusammen. Audio und Stimmabdrücke
-verlassen den Computer nie; Texte nur, wenn du einen KI-Assistenten verbindest.
+Nimmt Besprechungen und Anrufe **auf deinem Windows-PC** auf, transkribiert und fasst sie zusammen. Audio und Texte
+verlassen den Computer nur, wenn du es so wählst: zu deinem Telefon oder in die Sicherung im Netz, immer verschlüsselt, oder nur
+Texte zu einem KI-Assistenten. Stimmabdrücke nie.
 
-> Die App gibt es auf **Englisch, Italienisch, Französisch, Deutsch und Spanisch** (Einstellungen → Darstellung →
-> App-Sprache). Transkription, Übersetzung und Zusammenfassungen beherrschen ebenfalls mehrere Sprachen.
+> Die App gibt es auf **Englisch, Italienisch, Französisch, Deutsch und Spanisch** (Einstellungen → Allgemein →
+> Sprache und Darstellung). Transkription, Übersetzung und Zusammenfassungen beherrschen ebenfalls mehrere Sprachen.
 
 ## Herunterladen
 
@@ -67,9 +68,16 @@ Windows geschützt“ anzeigen. Klicke auf **Weitere Informationen** und dann au
 - **Im Vollbild ansehen**: das Video, die Folien in einem kleinen verschiebbaren Fenster, die Untertitel mit dem
   Namen der sprechenden Person, Notizen, Aufgaben und Entscheidungen an ihrem Zeitpunkt, die Zusammenfassung an der
   Seite.
-- **Exportiert** nach Markdown, Text, VTT-Untertitel und Word-Protokoll sowie **im DettAI-Format**, um eine
+- **Exportiert** nach Markdown, Text, VTT-Untertitel und Word- oder PDF-Protokoll sowie **im DettAI-Format**, um eine
   vollständige Aufnahme ohne Stimmabdrücke an eine Kollegin oder einen Kollegen weiterzugeben. **Importiert**
   Teams-Aufnahmen (MP4 mit dem VTT-Transkript) und DettAI-Dateien.
+- **Mail-Entwurf** mit der Zusammenfassung: Du liest ihn durch, korrigierst ihn und öffnest ihn in deinem Mailprogramm.
+  DettAI verschickt nichts.
+- **Mit dem Telefon** (Android-App, im Test): Du nimmst mit dem Telefon auf und findest alles auf dem PC, der die Stimmen
+  trennt und Zusammenfassung, Entscheidungen und Aufgaben zurückschickt. Verbunden wird per Code, unter Einstellungen →
+  Telefon.
+- **Sicherung** jeden Tag im Ordner deiner Wahl und auf Wunsch eine verschlüsselte Kopie in deinem OneDrive oder Google
+  Drive (Google Drive noch im Test). Sie lässt sich auch auf einem neuen PC wiederherstellen.
 - Optionaler **Schimpfwortfilter**: *** im Text und in den Exporten, ein Piepton beim Anhören.
 - Übersetzt, durchsucht das Archiv, schneidet und verbessert den Ton. Auf Italienisch, Englisch, Französisch,
   Deutsch und Spanisch.
@@ -81,6 +89,13 @@ ersten Mal, und die Update-Prüfung: eine anonyme Anfrage an GitHub nach der neu
 
 Nur wenn du die Karte einschaltest (optional), gehen Kartenkacheln und die Koordinaten der Aufnahmen (nie ihr
 Inhalt) an OpenStreetMap.
+
+Nur wenn du das Telefon verbindest (optional), gehen Aufnahmen zwischen Telefon und PC hin und her, verschlüsselt mit
+einem Schlüssel, der nur auf diesen beiden Geräten liegt: direkt in deinem Netz oder, wenn du es wählst, über dein Google
+Drive oder OneDrive.
+
+Nur wenn du die verschlüsselte Sicherung im Netz einschaltest (optional), gehen Audio, Bildschirmfotos und Texte in dein OneDrive oder
+Google Drive, auf dem PC mit einem Schlüssel verschlüsselt, den nur du hast: Weder der Dienst noch der Entwickler kann sie lesen.
 
 Nur wenn du den Connector für KI-Assistenten einschaltest (optional), geht der Text der Aufnahmen, die der
 Assistent liest, an dessen Dienst (zum Beispiel Anthropic oder OpenAI), nach dessen Bedingungen. Schaltest du den
@@ -103,7 +118,7 @@ DettAI trennt die Stimmen einer Aufnahme („Person 1“, „Person 2“). Das E
   Announcements ihren eigenen Thread.
 - Etwas funktioniert nicht: [Issues](https://github.com/adefelici/dettai/issues), mit der Version (Einstellungen →
   Hilfe und Updates) und dem, was du gerade getan hast. Bitte hänge keine Aufnahmen oder Transkripte echter Besprechungen an.
-- Aus der App (ab 0.8.14): Einstellungen → **Melden oder vorschlagen**: mit **Senden** kommt sie privat bei den
+- Aus der App: Einstellungen → **Melden oder vorschlagen**: mit **Senden** kommt sie privat bei den
   DettAI-Entwicklern an, ohne Konto und ohne Namen; oder die bereits ausgefüllte Seite öffnet sich hier auf GitHub.
 
 ## Hinweise
@@ -122,3 +137,5 @@ Idee und ursprüngliche App: VerbaAI Recorder von Nico Emanuelli, für iPhone, i
 Felici. Komponenten und Lizenzen sind in der App unter Info aufgeführt.
 
 Der Quellcode ist nicht öffentlich: Dieses Repository enthält nur die Versionen zum Installieren.
+
+© 2026 Andrea De Felici. Alle Rechte vorbehalten.

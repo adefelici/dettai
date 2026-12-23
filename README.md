@@ -4,10 +4,10 @@
 
 🇬🇧 English · 🇮🇹 [Italiano](README.it.md) · 🇫🇷 [Français](README.fr.md) · 🇩🇪 [Deutsch](README.de.md) · 🇪🇸 [Español](README.es.md)
 
-Records, transcribes and summarizes meetings and calls **on your Windows PC**. Audio and voiceprints never leave the
-computer; text only if you connect an AI assistant.
+Records, transcribes and summarizes meetings and calls **on your Windows PC**. Audio and text leave the computer only
+if you choose so: to your phone or in the remote backup, always encrypted, or text only to an AI assistant. Voiceprints never do.
 
-> The app is available in **English, Italian, French, German and Spanish** (Settings → Appearance → App language).
+> The app is available in **English, Italian, French, German and Spanish** (Settings → General → Language and appearance).
 > Transcription, translation and summaries handle several languages too.
 
 ## Download
@@ -64,9 +64,14 @@ The installer is not digitally signed, so on first run Windows may show "Windows
   description on request.
 - **Review in full screen**: the video, the slides in a small movable window, the subtitles with who is speaking,
   notes, actions and decisions at their moment, the summary at the side.
-- **Export** to Markdown, text, VTT subtitles and Word minutes, and **in DettAI format** to hand a complete
-  recording to a colleague, without voice prints. **Import** Teams recordings (MP4 with the VTT transcript) and
+- **Export** to Markdown, text, VTT subtitles and Word or PDF minutes, and **in DettAI format** to hand a complete
+  recording to a colleague, without voiceprints. **Import** Teams recordings (MP4 with the VTT transcript) and
   DettAI files.
+- **Email draft** with the recap: you reread it, correct it and open it in your mail program. DettAI sends nothing.
+- **With the phone** (Android app, in testing): record with the phone and find everything on the PC, which tells the
+  speakers apart and sends back summary, decisions and action items. You link it by scanning a code, from Settings → Phone.
+- **Backup** every day in the folder you choose and, if you like, an encrypted copy in your OneDrive or Google Drive
+  (Google Drive is still being tested). It can be restored on a new PC too.
 - Optional **profanity filter**: *** in the text and in exports, a beep when listening.
 - Translates, searches the archive, cuts and improves the audio. In Italian, English, French, German and Spanish.
 
@@ -77,6 +82,12 @@ first time, and the update check: an anonymous request to GitHub asking for the 
 
 Only if you turn on the map (optional), map tiles and the coordinates of recordings (never their content) go to
 OpenStreetMap.
+
+Only if you connect the phone (optional), recordings travel between phone and PC, encrypted with a key that stays on
+those two devices only: directly on your network, or through your Google Drive or OneDrive if you choose so.
+
+Only if you turn on the encrypted remote backup (optional), audio, screenshots and text go to your OneDrive or Google Drive, encrypted
+on the PC with a key only you have: the service cannot read them, and neither can the developer.
 
 Only if you turn on the connector for AI assistants (optional), the text of the recordings the assistant reads goes
 to that assistant's service (for example Anthropic or OpenAI), under its terms. Turning the connector off deletes the
@@ -99,7 +110,7 @@ DettAI tells the voices in a recording apart (“Person 1”, “Person 2”). R
   its own thread under Announcements.
 - Something is broken: [Issues](https://github.com/adefelici/dettai/issues), with the version (Settings →
   Help and updates) and what you were doing. Please don't attach recordings or transcripts of real meetings.
-- From the app (since 0.8.14): Settings → **Report or suggest**: with **Send** it reaches the DettAI developers
+- From the app: Settings → **Report or suggest**: with **Send** it reaches the DettAI developers
   privately, with no account and no name; or it opens the page here on GitHub, already filled in.
 
 ## Disclaimer
@@ -117,3 +128,5 @@ Idea and original app: VerbaAI Recorder by Nico Emanuelli, for iPhone, iPad and 
 Felici. Components and licenses are listed in the app, under About.
 
 The source code is not public: this repository only hosts the releases.
+
+© 2026 Andrea De Felici. All rights reserved.

@@ -4,11 +4,12 @@
 
 🇬🇧 [English](README.md) · 🇮🇹 [Italiano](README.it.md) · 🇫🇷 [Français](README.fr.md) · 🇩🇪 [Deutsch](README.de.md) · 🇪🇸 Español
 
-Graba, transcribe y resume reuniones y llamadas **en tu PC con Windows**. El audio y las huellas de voz no salen
-nunca del ordenador; los textos, solo si conectas un asistente de IA.
+Graba, transcribe y resume reuniones y llamadas **en tu PC con Windows**. El audio y los textos salen del ordenador
+solo si tú lo eliges: hacia tu teléfono o en la copia en remoto, siempre cifrados, o solo los textos hacia un asistente de IA.
+Las huellas de voz, nunca.
 
-> La aplicación está disponible en **inglés, italiano, francés, alemán y español** (Ajustes → Apariencia → Idioma de
-> la aplicación). La transcripción, la traducción y los resúmenes también manejan varios idiomas.
+> La aplicación está disponible en **inglés, italiano, francés, alemán y español** (Ajustes → General → Idioma y
+> apariencia). La transcripción, la traducción y los resúmenes también manejan varios idiomas.
 
 ## Descargar
 
@@ -64,9 +65,14 @@ PC». Haz clic en **Más información** y después en **Ejecutar de todas formas
   puede buscar) y una descripción de la IA a petición.
 - **Revisar a pantalla completa**: el vídeo, las diapositivas en una ventanita movible, los subtítulos con quien
   habla, notas, tareas y decisiones en su momento, el resumen al lado.
-- **Exporta** a Markdown, texto, subtítulos VTT y acta de Word, y **en formato DettAI** para pasar una grabación
+- **Exporta** a Markdown, texto, subtítulos VTT y acta en Word o PDF, y **en formato DettAI** para pasar una grabación
   completa a un compañero, sin huellas de voz. **Importa** las grabaciones de Teams (MP4 con la transcripción VTT)
   y los archivos DettAI.
+- **Borrador de correo** con el resumen: lo relees, lo corriges y lo abres en tu programa de correo. DettAI no envía nada.
+- **Con el teléfono** (aplicación para Android, en pruebas): grabas con el teléfono y lo encuentras todo en el PC, que
+  distingue quién habla y devuelve resumen, decisiones y tareas. Se conecta escaneando un código, en Ajustes → Teléfono.
+- **Copia de seguridad** cada día en la carpeta que elijas y, si quieres, una copia cifrada en tu OneDrive o Google Drive
+  (Google Drive aún en pruebas). Se restaura también en un PC nuevo.
 - **Filtro de palabrotas** opcional: *** en el texto y en las exportaciones, un pitido al escuchar.
 - Traduce, busca en el archivo, recorta y mejora el audio. En italiano, inglés, francés, alemán y español.
 
@@ -78,6 +84,12 @@ saber cuál es la última versión.
 
 Solo si activas el mapa (opcional), van a OpenStreetMap las teselas del mapa y las coordenadas de las grabaciones,
 nunca su contenido.
+
+Solo si conectas el teléfono (opcional), las grabaciones pasan entre el teléfono y el PC, cifradas con una clave que está
+solo en esos dos dispositivos: directamente en tu red, o a través de tu Google Drive u OneDrive si lo eliges.
+
+Solo si activas la copia cifrada en remoto (opcional), el audio, las capturas y los textos van a tu OneDrive o Google Drive, cifrados en el
+PC con una clave que solo tienes tú: ni el servicio ni el desarrollador pueden leerlos.
 
 Solo si activas el conector para asistentes de IA (opcional), el texto de las grabaciones que lee el asistente va
 al servicio de ese asistente (por ejemplo Anthropic u OpenAI), según sus condiciones. Al apagar el conector se borra
@@ -100,7 +112,7 @@ DettAI separa las voces de una grabación («Persona 1», «Persona 2»). El rec
   su propio hilo en Announcements.
 - Algo no funciona: [Issues](https://github.com/adefelici/dettai/issues), con la versión (Ajustes → Ayuda y actualizaciones)
   y lo que estabas haciendo. Por favor, no adjuntes grabaciones ni transcripciones de reuniones reales.
-- Desde la aplicación (desde la 0.8.14): Ajustes → **Informar o sugerir**: con **Enviar** llega en privado a quienes
+- Desde la aplicación: Ajustes → **Informar o sugerir**: con **Enviar** llega en privado a quienes
   desarrollan DettAI, sin cuenta y sin nombre; o se abre aquí en GitHub, ya rellenada.
 
 ## Avisos
@@ -118,3 +130,5 @@ Idea y aplicación original: VerbaAI Recorder, de Nico Emanuelli, para iPhone, i
 De Felici. Los componentes y sus licencias se enumeran en la aplicación, en Acerca de.
 
 El código fuente no es público: este repositorio solo aloja las versiones para instalar.
+
+© 2026 Andrea De Felici. Todos los derechos reservados.

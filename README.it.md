@@ -4,8 +4,9 @@
 
 🇬🇧 [English](README.md) · 🇮🇹 Italiano · 🇫🇷 [Français](README.fr.md) · 🇩🇪 [Deutsch](README.de.md) · 🇪🇸 [Español](README.es.md)
 
-Registra, trascrive e riassume riunioni e call **sul tuo PC Windows**. Audio e impronte vocali non escono mai dal
-computer; i testi solo se colleghi un assistente AI.
+Registra, trascrive e riassume riunioni e call **sul tuo PC Windows**. Audio e testi escono dal computer solo se lo
+scegli tu: verso il tuo telefono o nella copia di sicurezza in remoto, sempre cifrati, oppure i soli testi verso un assistente AI.
+Le impronte vocali mai.
 
 ## Scaricare
 
@@ -62,9 +63,15 @@ Fai clic su **Ulteriori informazioni**, poi su **Esegui comunque**.
   descrizione dell'AI su richiesta.
 - **Rivedi a schermo intero**: il video, le slide in una finestrella spostabile, i sottotitoli con chi parla, note,
   azioni e decisioni al loro momento, il riassunto a lato.
-- **Esporta** in Markdown, testo, sottotitoli VTT e verbale Word, e **in formato DettAI** per passare una
+- **Esporta** in Markdown, testo, sottotitoli VTT e verbale Word o PDF, e **in formato DettAI** per passare una
   registrazione completa a un collega, senza impronte vocali. **Importa** le registrazioni di Teams (MP4 con la
   trascrizione VTT) e i file DettAI.
+- **Bozza di mail** con il riepilogo: la rileggi, la correggi e la apri nel tuo programma di posta. DettAI non spedisce
+  niente.
+- **Col telefono** (app per Android, in prova): registri col telefono e ritrovi tutto sul PC, che distingue chi parla e
+  rimanda riassunto, decisioni e azioni. Si collega inquadrando un codice, da Impostazioni → Telefono.
+- **Copia di sicurezza** ogni giorno nella cartella che scegli e, se vuoi, una copia cifrata nel tuo OneDrive o Google
+  Drive (Google Drive è ancora in prova). Si ripristina anche su un PC nuovo.
 - **Filtro parolacce** facoltativo: *** nel testo e nelle esportazioni, un bip all'ascolto.
 - Traduce, cerca nell'archivio, taglia e migliora l'audio. In italiano, inglese, francese, tedesco e spagnolo.
 
@@ -75,6 +82,12 @@ e il controllo degli aggiornamenti: una richiesta anonima a GitHub per sapere qu
 
 Solo se accendi la mappa (facoltativa), vanno a OpenStreetMap i riquadri della mappa e le coordinate delle
 registrazioni, mai il loro contenuto.
+
+Solo se colleghi il telefono (facoltativo), le registrazioni passano tra telefono e PC, cifrate con una chiave che sta
+solo sui due: direttamente sulla tua rete, o attraverso il tuo Google Drive o OneDrive se lo scegli tu.
+
+Solo se attivi la copia cifrata in remoto (facoltativa), audio, schermate e testi vanno nel tuo OneDrive o Google Drive, cifrati sul
+PC con una chiave che hai solo tu: il servizio non li può leggere, e nemmeno lo sviluppatore.
 
 Solo se accendi il connettore per gli assistenti AI (facoltativo), i testi delle registrazioni che l'assistente
 legge vanno al servizio di quell'assistente (per esempio Anthropic o OpenAI), secondo le sue condizioni. Spegnendo
@@ -97,7 +110,7 @@ DettAI separa le voci di una registrazione («Persona 1», «Persona 2»). Il ri
   discussione negli Annunci.
 - Qualcosa non funziona: [Issue](https://github.com/adefelici/dettai/issues), con la versione (Impostazioni →
   Aiuto e aggiornamenti) e cosa stavi facendo. Non allegare registrazioni o trascrizioni di riunioni vere.
-- Dall'app (dalla 0.8.14): Impostazioni → **Segnala o suggerisci**: con **Invia** arriva in privato a chi sviluppa DettAI,
+- Dall'app: Impostazioni → **Segnala o suggerisci**: con **Invia** arriva in privato a chi sviluppa DettAI,
   senza account e senza nome; oppure si apre qui su GitHub già compilata.
 
 ## Avvertenze
@@ -115,3 +128,5 @@ Idea e app originale: VerbaAI Recorder di Nico Emanuelli, per iPhone, iPad e Mac
 Felici. Componenti e licenze sono elencati nell'app, in Informazioni.
 
 Il codice sorgente non è pubblico: qui ci sono solo le versioni da installare.
+
+© 2026 Andrea De Felici. Tutti i diritti riservati.

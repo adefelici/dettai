@@ -4,11 +4,12 @@
 
 🇬🇧 [English](README.md) · 🇮🇹 [Italiano](README.it.md) · 🇫🇷 Français · 🇩🇪 [Deutsch](README.de.md) · 🇪🇸 [Español](README.es.md)
 
-Enregistre, transcrit et résume réunions et appels **sur votre PC Windows**. L'audio et les empreintes vocales ne
-quittent jamais l'ordinateur ; les textes, seulement si vous connectez un assistant IA.
+Enregistre, transcrit et résume réunions et appels **sur votre PC Windows**. L'audio et les textes ne quittent
+l'ordinateur que si vous le choisissez : vers votre téléphone ou dans la sauvegarde à distance, toujours chiffrés, ou les seuls
+textes vers un assistant IA. Les empreintes vocales, jamais.
 
-> L'application est disponible en **anglais, italien, français, allemand et espagnol** (Paramètres → Apparence →
-> Langue de l'application). La transcription, la traduction et les résumés gèrent aussi plusieurs langues.
+> L'application est disponible en **anglais, italien, français, allemand et espagnol** (Paramètres → Général →
+> Langue et apparence). La transcription, la traduction et les résumés gèrent aussi plusieurs langues.
 
 ## Télécharger
 
@@ -68,9 +69,16 @@ protégé votre ordinateur ». Cliquez sur **Informations complémentaires**, pu
   l'OCR de Windows (on peut aussi le rechercher) et une description par l'IA sur demande.
 - **Revoir en plein écran** : la vidéo, les diapositives dans une petite fenêtre déplaçable, les sous-titres avec
   qui parle, les notes, les actions et les décisions à leur moment, le résumé sur le côté.
-- **Exporte** en Markdown, texte, sous-titres VTT et compte rendu Word, et **au format DettAI** pour transmettre un
+- **Exporte** en Markdown, texte, sous-titres VTT et compte rendu Word ou PDF, et **au format DettAI** pour transmettre un
   enregistrement complet à un collègue, sans empreintes vocales. **Importe** les enregistrements de Teams (MP4 avec
   la transcription VTT) et les fichiers DettAI.
+- **Brouillon d'e-mail** avec le récapitulatif : vous le relisez, le corrigez et l'ouvrez dans votre logiciel de
+  messagerie. DettAI n'envoie rien.
+- **Avec le téléphone** (application Android, en test) : vous enregistrez avec le téléphone et retrouvez tout sur le PC,
+  qui distingue les voix et renvoie résumé, décisions et actions. On le relie en scannant un code, depuis Paramètres →
+  Téléphone.
+- **Copie de sauvegarde** chaque jour dans le dossier de votre choix et, si vous voulez, une copie chiffrée dans votre
+  OneDrive ou Google Drive (ce dernier encore en test). Elle se restaure aussi sur un nouveau PC.
 - **Filtre des grossièretés** facultatif : *** dans le texte et dans les exportations, un bip à l'écoute.
 - Traduit, recherche dans l'archive, coupe et améliore l'audio. En italien, anglais, français, allemand et
   espagnol.
@@ -83,6 +91,13 @@ connaître la dernière version.
 
 Seulement si vous activez la carte (facultative), les tuiles et les coordonnées des enregistrements (jamais leur
 contenu) passent par OpenStreetMap.
+
+Seulement si vous connectez le téléphone (facultatif), les enregistrements passent entre le téléphone et le PC, chiffrés
+avec une clé qui ne se trouve que sur ces deux appareils : directement sur votre réseau, ou par votre Google Drive ou
+OneDrive si vous le choisissez.
+
+Seulement si vous activez la sauvegarde chiffrée à distance (facultative), l'audio, les captures et les textes vont dans votre OneDrive ou
+Google Drive, chiffrés sur le PC avec une clé que vous seul avez : le service ne peut pas les lire, le développeur non plus.
 
 Seulement si vous activez le connecteur pour les assistants IA (facultatif), le texte des enregistrements que
 l'assistant lit va au service de cet assistant (par exemple Anthropic ou OpenAI), selon ses conditions. Désactiver
@@ -106,7 +121,7 @@ DettAI sépare les voix d'un enregistrement (« Personne 1 », « Personne 2 »)
 - Quelque chose ne fonctionne pas : [Issues](https://github.com/adefelici/dettai/issues), en indiquant la version
   (Paramètres → Aide et mises à jour) et ce que vous faisiez. Merci de ne pas joindre d'enregistrements ni de transcriptions
   de vraies réunions.
-- Depuis l'application (à partir de la 0.8.14) : Paramètres → **Signaler ou suggérer** : avec **Envoyer**, elle arrive en
+- Depuis l'application : Paramètres → **Signaler ou suggérer** : avec **Envoyer**, elle arrive en
   privé à l'équipe de DettAI, sans compte et sans nom ; ou bien la page s'ouvre ici sur GitHub, déjà remplie.
 
 ## Avertissements
@@ -125,3 +140,5 @@ Idée et application d'origine : VerbaAI Recorder de Nico Emanuelli, pour iPhone
 De Felici. Les composants et leurs licences sont listés dans l'application, sous À propos.
 
 Le code source n'est pas public : ce dépôt ne contient que les versions à installer.
+
+© 2026 Andrea De Felici. Tous droits réservés.
